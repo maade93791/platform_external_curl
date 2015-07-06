@@ -30,5 +30,5 @@ CFLAGS=(
 CFLAGS="${CFLAGS[@]}"
 ./configure --host=arm-linux-androideabi --with-ssl="${T}/external/boringssl" \
   CFLAGS="${CFLAGS}"  LIBS="-lc" CPPFLAGS="${CFLAGS}" \
-  LDFLAGS="-L${ANDROID_PRODUCT_OUT}/obj/lib/"
+  LDFLAGS="-L${ANDROID_PRODUCT_OUT}/obj/lib/" --disable-ntlm-wb
 
