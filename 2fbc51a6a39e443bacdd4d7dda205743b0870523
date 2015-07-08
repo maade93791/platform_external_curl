@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "135425e3_1cc4d283",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-07-08T18:42:55Z",
+      "side": 1,
+      "message": "why? there are definitely people who\u0027d like it. http://b/21038236.",
+      "revId": "2fbc51a6a39e443bacdd4d7dda205743b0870523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
