@@ -34,6 +34,24 @@
       "revId": "e4975ae8dd12061dda36ad9a0712ad2f912c9a19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "736d61b3_5dc47484",
+        "filename": "androidconfigure",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-07-08T19:55:15Z",
+      "side": 1,
+      "message": "i usually grep for \"32\", \"64\", or \"SIZE\", but it\u0027s generally worth going through manually anyway to look for places where the configure script has missed something (so we can either get the configure script fixed or change something in our headers so that its guess works).",
+      "parentUuid": "f80dae2c_63d8ed17",
+      "revId": "e4975ae8dd12061dda36ad9a0712ad2f912c9a19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
