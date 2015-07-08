@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f356b1ec_ae8f1284",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-07-08T18:27:18Z",
+      "side": 0,
+      "message": "a better way to do this is probably to add a symlink.",
+      "revId": "d43abe883892fe84137052fd27ecd956a2c7cacf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
