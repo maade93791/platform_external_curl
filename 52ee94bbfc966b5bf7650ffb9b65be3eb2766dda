@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "534a1d43_2f007ebf",
+        "filename": "configure.ac",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1019036
+      },
+      "writtenOn": "2015-07-08T18:46:27Z",
+      "side": 1,
+      "message": "Something like \"HMAC_Init\" should probably be less likely to disappear in the future.",
+      "range": {
+        "startLine": 1501,
+        "startChar": 26,
+        "endLine": 1501,
+        "endChar": 33
+      },
+      "revId": "52ee94bbfc966b5bf7650ffb9b65be3eb2766dda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
