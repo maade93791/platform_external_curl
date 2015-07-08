@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "736d61b3_a4c01920",
+        "filename": "androidconfigure",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-07-08T18:29:48Z",
+      "side": 1,
+      "message": "did you check that the result doesn\u0027t contain any hard-coded LP32isms?",
+      "revId": "e4975ae8dd12061dda36ad9a0712ad2f912c9a19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
