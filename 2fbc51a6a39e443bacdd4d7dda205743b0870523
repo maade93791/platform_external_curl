@@ -16,6 +16,24 @@
       "revId": "2fbc51a6a39e443bacdd4d7dda205743b0870523",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "789c5e2a_8f1b052d",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:44:08Z",
+      "side": 1,
+      "message": "no good reasons.\nAdded back",
+      "parentUuid": "135425e3_1cc4d283",
+      "revId": "2fbc51a6a39e443bacdd4d7dda205743b0870523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
