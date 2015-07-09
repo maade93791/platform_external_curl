@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "586ddaeb_ceb263d0",
+        "filename": "include/curl/curlbuild.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f80dae2c_e39f5d63",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "135425e3_41faf5ec",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2015-07-08T18:41:30Z",
       "side": 1,
       "message": "you don\u0027t want IPv6?",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f80dae2c_d9132610",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "Yes, I was missing a configure flag",
+      "parentUuid": "135425e3_41faf5ec",
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "534a1d43_ed6f5ea6",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "This is dead code it seems: there is no configure check for err.h and it doesn\u0027t seem to be used anymore...",
+      "parentUuid": "135425e3_21b89133",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "135425e3_018aad73",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2015-07-08T18:41:30Z",
       "side": 1,
       "message": "we do. (like glibc, we support both strerror_r variants.) i\u0027d be curious to know why configure got this wrong too.",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "135425e3_e533f280",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "It looks like the two strerror_r are exclusive, no ?\nSetting __USE_GNU in CFLAGS makes this check pass and HAVE_POSIX_STRERROR_R (further down) fail.\n\nDo you prefer using the glibc one ?",
+      "parentUuid": "135425e3_018aad73",
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "586ddaeb_6e81d7d7",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "534a1d43_4faa225e",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f80dae2c_2339d5dd",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -98,6 +188,24 @@
       "writtenOn": "2015-07-08T18:41:30Z",
       "side": 1,
       "message": "how did it miss this?!",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "135425e3_c8436560",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "This is a bad comment: we only check for pthread.h if we compile curl with the threaded resolver feature.",
+      "parentUuid": "f80dae2c_2339d5dd",
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "1859a245_28066b28",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "I was missing the machine specific includes in the path.\nThanks!",
+      "parentUuid": "736d61b3_44cf4523",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f356b1ec_b12db3d2",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -132,6 +258,24 @@
       "writtenOn": "2015-07-08T18:41:30Z",
       "side": 1,
       "message": "?",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f356b1ec_2747c5f2",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f356b1ec_b12db3d2",
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -172,6 +316,24 @@
     },
     {
       "key": {
+        "uuid": "789c5e2a_0fd5b5ad",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 893,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "f356b1ec_511f278e",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f356b1ec_b1505333",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -189,6 +351,24 @@
     },
     {
       "key": {
+        "uuid": "d8970a01_58edc53b",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 896,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f356b1ec_b1505333",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "135425e3_c1618535",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -200,6 +380,24 @@
       "writtenOn": "2015-07-08T18:41:30Z",
       "side": 1,
       "message": "ah, okay. that at least explains the off_t.",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "387026c3_0d3621ef",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1001,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:37:32Z",
+      "side": 1,
+      "message": "I left the hardcoded OFF_T size \u003d, it is correct with this, right?",
+      "parentUuid": "135425e3_c1618535",
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
