@@ -401,6 +401,24 @@
       "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "789c5e2a_affa8136",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1001,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2015-07-09T23:41:14Z",
+      "side": 1,
+      "message": "yes. (strictly speaking: \"as long as you don\u0027t try to build with an old NDK\", but for your purposes, \"yes\".)",
+      "parentUuid": "387026c3_0d3621ef",
+      "revId": "39ea860b7d207737196133df61f76ef45c9e6306",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
