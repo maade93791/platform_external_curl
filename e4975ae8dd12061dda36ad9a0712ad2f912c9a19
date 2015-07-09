@@ -52,6 +52,24 @@
       "revId": "e4975ae8dd12061dda36ad9a0712ad2f912c9a19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8970a01_5834e567",
+        "filename": "androidconfigure",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1076133
+      },
+      "writtenOn": "2015-07-09T23:35:03Z",
+      "side": 1,
+      "message": "I removed as much as possible from both the configure script and the code and replace by bionic macros and sizeof calls (CL in review)",
+      "parentUuid": "736d61b3_5dc47484",
+      "revId": "e4975ae8dd12061dda36ad9a0712ad2f912c9a19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
