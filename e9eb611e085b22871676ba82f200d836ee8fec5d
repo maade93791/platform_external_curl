@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a567a60d_811a0048",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2015-12-10T17:33:34Z",
+      "side": 1,
+      "message": "(maybe just to me) it feels more natural to switch to the other way around\n\nlibcurl_shared_libs :\u003d libcrypto libssl libz\n...\n\nfor target:\nLOCAL_SHARED_LIBRARIES :\u003d $(libcurl_shared_libs)\n\nand for host:\nLOCAL_SHARED_LIBRARIES :\u003d $(libcurl_shared_libs:\u003d-host)",
+      "range": {
+        "startLine": 71,
+        "startChar": 26,
+        "endLine": 71,
+        "endChar": 55
+      },
+      "revId": "e9eb611e085b22871676ba82f200d836ee8fec5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a567a60d_0126f098",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2015-12-10T17:33:34Z",
+      "side": 1,
+      "message": "looks like we don\u0027t need this line for Linux host?",
+      "range": {
+        "startLine": 128,
+        "startChar": 0,
+        "endLine": 128,
+        "endChar": 25
+      },
+      "revId": "e9eb611e085b22871676ba82f200d836ee8fec5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e55fde25_39191b04",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2015-12-10T17:33:34Z",
+      "side": 1,
+      "message": "HAVE_MEMRCHR is available on Linux host with -D_GNU_SOURCE\u003d1. shall we add -D_GNU_SOURCE\u003d1 to CFLAGS and change this one to \"ifndef __APPLE__\"?",
+      "range": {
+        "startLine": 443,
+        "startChar": 0,
+        "endLine": 445,
+        "endChar": 6
+      },
+      "revId": "e9eb611e085b22871676ba82f200d836ee8fec5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "855c6237_1bc40b65",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1056365
+      },
+      "writtenOn": "2015-12-10T17:33:34Z",
+      "side": 1,
+      "message": "this one is not needed on Linux host?",
+      "range": {
+        "startLine": 448,
+        "startChar": 0,
+        "endLine": 448,
+        "endChar": 25
+      },
+      "revId": "e9eb611e085b22871676ba82f200d836ee8fec5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
