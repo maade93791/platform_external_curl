@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "05487277_52802a1b",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2015-12-10T20:52:33Z",
+      "side": 1,
+      "message": "I can do that here because it happens that all the required shared libs have a -host suffix, but many other don\u0027t use the -host suffix. This list is unlikely to change so I\u0027ll switch them.",
+      "parentUuid": "a567a60d_811a0048",
+      "range": {
+        "startLine": 71,
+        "startChar": 26,
+        "endLine": 71,
+        "endChar": 55
+      },
+      "revId": "e9eb611e085b22871676ba82f200d836ee8fec5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a567a60d_0126f098",
         "filename": "lib/curl_config.h",
         "patchSetId": 1
