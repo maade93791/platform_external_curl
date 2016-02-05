@@ -30,7 +30,8 @@ LOCAL_SRC_FILES := $(addprefix lib/,$(CSOURCES))
 LOCAL_C_INCLUDES := $(curl_includes)
 LOCAL_CFLAGS := $(curl_CFLAGS)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/include
-
+LOCAL_SDK_VERSION := 19
+LOCAL_NDK_STL_VARIANT := c++_static
 LOCAL_MODULE:= libcurl
 LOCAL_MODULE_TAGS := optional
 LOCAL_STATIC_LIBRARIES := libcrypto_static libz
