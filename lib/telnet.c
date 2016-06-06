@@ -69,22 +69,22 @@
 
 #define SUBBUFSIZE 512
 
-#define CURL_SB_CLEAR(x)  x->subpointer = x->subbuffer
+#define CURL_SB_CLEAR(x)  x->subpointer = (x)->subbuffer
 #define CURL_SB_TERM(x)                                 \
   do {                                                  \
-    x->subend = x->subpointer;                          \
+    (x)->subend = (x)->subpointer;                      \
     CURL_SB_CLEAR(x);                                   \
   } WHILE_FALSE
-#define CURL_SB_ACCUM(x,c)                                   \
-  do {                                                       \
-    if(x->subpointer < (x->subbuffer+sizeof x->subbuffer))   \
-      *x->subpointer++ = (c);                                \
+#define CURL_SB_ACCUM(x,c)                                        \
+  do {                                                            \
+    if((x)->subpointer < ((x)->subbuffer+sizeof (x)->subbuffer))  \
+      *(x)->subpointer++ = (c);                                   \
   } WHILE_FALSE
 
-#define  CURL_SB_GET(x) ((*x->subpointer++)&0xff)
-#define  CURL_SB_PEEK(x)   ((*x->subpointer)&0xff)
-#define  CURL_SB_EOF(x) (x->subpointer >= x->subend)
-#define  CURL_SB_LEN(x) (x->subend - x->subpointer)
+#define  CURL_SB_GET(x) ((*(x)->subpointer++)&0xff)
+#define  CURL_SB_PEEK(x)   ((*(x)->subpointer)&0xff)
+#define  CURL_SB_EOF(x) ((x)->subpointer >= (x)->subend)
+#define  CURL_SB_LEN(x) ((x)->subend - (x)->subpointer)
 
 #ifdef CURL_DISABLE_VERBOSE_STRINGS
 #define printoption(a,b,c,d)  Curl_nop_stmt
@@ -1068,6 +1068,7 @@ CURLcode telrcv(struct connectdata *conn,
   struct SessionHandle *data = conn->data;
   struct TELNET *tn = (struct TELNET *)data->req.protop;
 
+/* NOLINT: clang-tidy adds parentheses around multi-statements */
 #define startskipping()                                       \
   if(startwrite >= 0) {                                       \
     result = Curl_client_write(conn,                          \
@@ -1077,7 +1078,7 @@ CURLcode telrcv(struct connectdata *conn,
     if(result)                                                \
       return result;                                          \
   }                                                           \
-  startwrite = -1
+  startwrite = -1  /* NOLINT */
 
 #define writebyte() \
     if(startwrite < 0) \

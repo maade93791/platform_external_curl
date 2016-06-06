@@ -316,7 +316,8 @@ CURL_EXTERN CURLMcode curl_multi_timeout(CURLM *multi_handle,
 #undef CINIT /* re-using the same name as in curl.h */
 
 #ifdef CURL_ISOCPP
-#define CINIT(name,type,num) CURLMOPT_ ## name = CURLOPTTYPE_ ## type + num
+/* NOLINT: clang-tidy warns about partial or non-terminated statement in macros */
+#define CINIT(name,type,num) CURLMOPT_ ## name = CURLOPTTYPE_ ## type + (num) /* NOLINT */
 #else
 /* The macro "##" is ISO C, we assume pre-ISO C doesn't support it. */
 #define LONG          CURLOPTTYPE_LONG

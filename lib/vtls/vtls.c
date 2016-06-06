@@ -76,8 +76,8 @@
 #include "memdebug.h"
 
 /* convenience macro to check if this handle is using a shared SSL session */
-#define SSLSESSION_SHARED(data) (data->share &&                        \
-                                 (data->share->specifier &             \
+#define SSLSESSION_SHARED(data) ((data)->share &&                        \
+                                 ((data)->share->specifier &             \
                                   (1<<CURL_LOCK_DATA_SSL_SESSION)))
 
 static bool safe_strequal(char* str1, char* str2)

@@ -325,7 +325,7 @@ static CURLcode file_upload(struct connectdata *conn)
 #ifdef O_BINARY
 #define MODE_DEFAULT O_WRONLY|O_CREAT|O_BINARY
 #else
-#define MODE_DEFAULT O_WRONLY|O_CREAT
+#define MODE_DEFAULT (O_WRONLY|O_CREAT)
 #endif
 
   if(data->state.resume_from)
