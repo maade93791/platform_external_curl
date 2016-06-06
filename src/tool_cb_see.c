@@ -34,8 +34,8 @@
    both represent the same value. Maximum offset used here when we lseek
    using a 'long' data type offset */
 
-#define OUR_MAX_SEEK_L  2147483647L - 1L
-#define OUR_MAX_SEEK_O  CURL_OFF_T_C(0x7FFFFFFF) - CURL_OFF_T_C(0x1)
+#define OUR_MAX_SEEK_L  (2147483647L - 1L)
+#define OUR_MAX_SEEK_O  (CURL_OFF_T_C(0x7FFFFFFF) - CURL_OFF_T_C(0x1))
 
 /*
 ** callback for CURLOPT_SEEKFUNCTION

@@ -30,7 +30,7 @@ struct conncache {
   struct timeval last_cleanup;
 };
 
-#define BUNDLE_NO_MULTIUSE -1
+#define BUNDLE_NO_MULTIUSE (-1)
 #define BUNDLE_UNKNOWN     0  /* initial value */
 #define BUNDLE_PIPELINING  1
 #define BUNDLE_MULTIPLEX   2

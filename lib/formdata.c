@@ -807,7 +807,7 @@ static curl_off_t VmsSpecialSize(const char * name,
 #endif
 
 #ifndef __VMS
-#define filesize(name, stat_data) (stat_data.st_size)
+#define filesize(name, stat_data) ((stat_data).st_size)
 #else
     /* Getting the expected file size needs help on VMS */
 #define filesize(name, stat_data) VmsSpecialSize(name, &stat_data)
