@@ -112,13 +112,13 @@ struct tzinfo {
 static int parsedate(const char *date, time_t *output);
 
 #define PARSEDATE_OK     0
-#define PARSEDATE_FAIL   -1
+#define PARSEDATE_FAIL   (-1)
 #define PARSEDATE_LATER  1
 #define PARSEDATE_SOONER 2
 
 /* Here's a bunch of frequently used time zone names. These were supported
    by the old getdate parser. */
-#define tDAYZONE -60       /* offset for daylight savings time */
+#define tDAYZONE - 60      /* NOLINT bop offset for daylight savings time */
 static const struct tzinfo tz[]= {
   {"GMT", 0},              /* Greenwich Mean */
   {"UTC", 0},              /* Universal (Coordinated) */

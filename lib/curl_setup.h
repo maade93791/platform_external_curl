@@ -389,7 +389,7 @@
 #endif
 
 #ifndef LSEEK_ERROR
-#  define LSEEK_ERROR (off_t)-1
+#  define LSEEK_ERROR ((off_t)-1)
 #endif
 
 /*

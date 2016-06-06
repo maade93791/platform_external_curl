@@ -117,7 +117,7 @@ typedef SOCKET curl_socket_t;
 #define CURL_SOCKET_BAD INVALID_SOCKET
 #else
 typedef int curl_socket_t;
-#define CURL_SOCKET_BAD -1
+#define CURL_SOCKET_BAD (-1)
 #endif
 #define curl_socket_typedef
 #endif /* curl_socket_typedef */
@@ -825,7 +825,8 @@ typedef enum {
 #endif
 
 #ifdef CURL_ISOCPP
-#define CINIT(na,t,nu) CURLOPT_ ## na = CURLOPTTYPE_ ## t + nu
+/* NOLINT: clang-tidy warns about partial or non-terminated statement in macros */
+#define CINIT(na,t,nu) CURLOPT_ ## na = CURLOPTTYPE_ ## t + (nu)  /* NOLINT */
 #else
 /* The macro "##" is ISO C, we assume pre-ISO C doesn't support it. */
 #define LONG          CURLOPTTYPE_LONG

@@ -113,7 +113,7 @@ mk_hash_element(const void *key, size_t key_len, const void *p)
   return he;
 }
 
-#define FETCH_LIST(x,y,z) x->table[x->hash_func(y, z, x->slots)]
+#define FETCH_LIST(x,y,z) x->table[(x)->hash_func(y, z, (x)->slots)]
 
 /* Insert the data in the hash. If there already was a match in the hash,
  * that data is replaced.
