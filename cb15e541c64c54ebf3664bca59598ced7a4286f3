@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e0da8734_e0cd3c69",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 901,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-06-29T04:50:23Z",
+      "side": 1,
+      "message": "do we need to remove this to work on LP64?",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e0da8734_20f9e487",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 907,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-06-29T04:50:23Z",
+      "side": 1,
+      "message": "(that\u0027s weird --- long and void* seem to be LP32, but off_t is LP64?)",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e0da8734_00cb0854",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 910,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-06-29T04:50:23Z",
+      "side": 1,
+      "message": "likewise.",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
