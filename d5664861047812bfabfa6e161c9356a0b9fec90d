@@ -16,6 +16,24 @@
       "revId": "d5664861047812bfabfa6e161c9356a0b9fec90d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c05823e8_04d5361a",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2016-06-29T23:13:56Z",
+      "side": 1,
+      "message": "I expect people to do this kind of scripts where you customize all the details of your \"./configure\" call so anybody can take over updating the repo and just re-run a script. I think I did that for some other external/ repo.",
+      "parentUuid": "c05823e8_84c606a8",
+      "revId": "d5664861047812bfabfa6e161c9356a0b9fec90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
