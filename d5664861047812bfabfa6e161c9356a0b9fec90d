@@ -34,6 +34,24 @@
       "revId": "d5664861047812bfabfa6e161c9356a0b9fec90d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "60da17ab_89fd1975",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-06-29T23:31:30Z",
+      "side": 1,
+      "message": "it\u0027s certainly a good idea, but hardly any projects do it :-(\n\nwe need more chrome folks working on android!",
+      "parentUuid": "c05823e8_04d5361a",
+      "revId": "d5664861047812bfabfa6e161c9356a0b9fec90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
