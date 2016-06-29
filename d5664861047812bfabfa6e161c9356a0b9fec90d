@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c05823e8_84c606a8",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-06-29T23:02:13Z",
+      "side": 1,
+      "message": "(btw, these ones were expected --- we really did add \u003cifaddrs.h\u003e and its functions between the last commit and now. i have a bug somewhere to go and do this for all the affected projects, so you\u0027ve saved me some work here!)",
+      "revId": "d5664861047812bfabfa6e161c9356a0b9fec90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
