@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "c05823e8_e41fba55",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 901,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2016-06-29T22:52:55Z",
+      "side": 1,
+      "message": "grepping around doesn\u0027t seem that this is being used actually. Removed.",
+      "parentUuid": "e0da8734_e0cd3c69",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0da8734_20f9e487",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "c05823e8_642c2a89",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 907,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2016-06-29T22:52:55Z",
+      "side": 1,
+      "message": "This config.h is generated for the \"aosp_arm\" target, so that would be expected, but we still default to large file support somewhere so off_t is 64 bits. Deleted this as well. Not used.",
+      "parentUuid": "e0da8734_20f9e487",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0da8734_00cb0854",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -47,6 +83,24 @@
       "writtenOn": "2016-06-29T04:50:23Z",
       "side": 1,
       "message": "likewise.",
+      "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c05823e8_0429b677",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 910,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2016-06-29T22:52:55Z",
+      "side": 1,
+      "message": "Deleted.",
+      "parentUuid": "e0da8734_00cb0854",
       "revId": "cb15e541c64c54ebf3664bca59598ced7a4286f3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
