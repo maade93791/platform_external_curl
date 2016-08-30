@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d149e57c_47c4f004",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-08-30T21:07:13Z",
+      "side": 1,
+      "message": "Collapse this into the cc_library",
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d149e57c_e73bdc27",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-08-30T21:07:13Z",
+      "side": 1,
+      "message": "host_supported: true",
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d149e57c_a735e433",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-08-30T21:07:13Z",
+      "side": 1,
+      "message": "unique_host_soname: true\n\nThis will cause the host library to be built as \"libcurl-host.so\" while still being part of the module \"libcurl\".  Since build/core/Makefile is depending on the file name it won\u0027t need to be updated to remove -host.",
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d149e57c_8732e847",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-08-30T21:07:13Z",
+      "side": 1,
+      "message": "Remove this",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 193,
+        "endChar": 1
+      },
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
