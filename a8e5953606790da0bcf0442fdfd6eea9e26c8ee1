@@ -73,6 +73,30 @@
       "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d149e57c_6776cc6e",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1076863
+      },
+      "writtenOn": "2016-08-30T21:39:43Z",
+      "side": 1,
+      "message": "Unfortunately, other targets explicitly refer to the host library as libcurl-host, for example:\n\n  /build/core/Makefile:1650:  $(HOST_LIBRARY_PATH)/libcurl-host$(HOST_SHLIB_SUFFIX) \\\n  ./external/libbrillo/Android.mk:367:    libbrillo-stream libcurl-host\n\nSo, I\u0027m doing this not because I want to avoid .so name conflict, but to match the expectations of the existing targets.",
+      "parentUuid": "d149e57c_8732e847",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 193,
+        "endChar": 1
+      },
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
