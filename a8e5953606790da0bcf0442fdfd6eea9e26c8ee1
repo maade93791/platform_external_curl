@@ -97,6 +97,30 @@
       "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d149e57c_27cc5484",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-08-30T21:45:43Z",
+      "side": 1,
+      "message": "The first is fixed by adding unique_host_soname (see comment above).\nThe second is a trivial change to external/libbrillo.",
+      "parentUuid": "d149e57c_6776cc6e",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 193,
+        "endChar": 1
+      },
+      "revId": "a8e5953606790da0bcf0442fdfd6eea9e26c8ee1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
