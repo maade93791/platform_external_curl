@@ -1,0 +1,9 @@
+Verified+1: Alex Vakulenko <avakulenko@google.com>
+Autosubmit+1: Alex Vakulenko <avakulenko@google.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Wed, 31 Aug 2016 18:14:20 +0000
+Reviewed-on: https://android-review.googlesource.com/266694
+Project: platform/external/curl
+Branch: refs/heads/master
