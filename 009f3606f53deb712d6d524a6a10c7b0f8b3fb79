@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c714b5a_78028d27",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-10-20T18:01:16Z",
+      "side": 1,
+      "message": "-lrt isn\u0027t available on darwin",
+      "revId": "009f3606f53deb712d6d524a6a10c7b0f8b3fb79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
