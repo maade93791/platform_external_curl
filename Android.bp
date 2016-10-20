@@ -183,6 +183,7 @@ cc_library {
                     "libz-host",
                 ],
             },
+            host_ldlibs: ["-lrt"],
         },
         android: {
             shared: {
