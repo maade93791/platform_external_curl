@@ -897,6 +897,9 @@
 /* Define to the function return type for send. */
 #define SEND_TYPE_RETV int
 
+#define SIZEOF_SHORT 2
+#define SIZEOF_INT 4
+
 /* The size of `long long', as computed by sizeof. */
 /* #undef SIZEOF_LONG_LONG */
 
