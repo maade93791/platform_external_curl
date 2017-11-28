@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "508acdc8_7becf199",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-11-28T21:14:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1454636f_3fabfed0",
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dad6cf3_2057d754",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
