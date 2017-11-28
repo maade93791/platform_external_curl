@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "1454636f_3fabfed0",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-11-28T20:34:31Z",
+      "side": 1,
+      "message": "if we can\u0027t easily put the correct value in OS, a generic \"Android\" seems better to me.",
+      "parentUuid": "e7cbb0ca_7d0c2358",
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dad6cf3_2057d754",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
