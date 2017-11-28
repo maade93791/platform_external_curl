@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "952c44e0_5999f608",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-11-28T17:47:22Z",
+      "side": 1,
+      "message": "?",
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dad6cf3_2057d754",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 879,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2017-11-28T17:47:22Z",
+      "side": 1,
+      "message": "you\u0027re deleting the others but not this?",
+      "range": {
+        "startLine": 878,
+        "startChar": 0,
+        "endLine": 879,
+        "endChar": 29
+      },
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
