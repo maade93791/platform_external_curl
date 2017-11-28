@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a10881a_2156d36b",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-11-28T15:03:39Z",
+      "side": 1,
+      "message": "hmmm.. this is a bug in the configure script \u003d/. recv() returns ssize_t in bionic. I\u0027ll update the local patch to workaround it.",
+      "range": {
+        "startLine": 837,
+        "startChar": 23,
+        "endLine": 837,
+        "endChar": 26
+      },
+      "revId": "9aa894e5afcd49281b9ce82d839d575c8d2ca784",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
