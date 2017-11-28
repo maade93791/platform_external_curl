@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e7cbb0ca_7d0c2358",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-11-28T20:22:24Z",
+      "side": 1,
+      "message": "Your previous CL updating to 55.1 made a change in autoconf.ac that makes it produce this output (I guess you didn\u0027t run the ./androidconfigure tool after the update ;-). I can remove this line here and leave the one in Android.bp (via the local-configure.patch); or can leave this here but remove the -DOS\u003dAndroid in Android.bp; which one do you prefer?",
+      "parentUuid": "952c44e0_5999f608",
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dad6cf3_2057d754",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2017-11-28T17:47:22Z",
       "side": 1,
       "message": "you\u0027re deleting the others but not this?",
+      "range": {
+        "startLine": 878,
+        "startChar": 0,
+        "endLine": 879,
+        "endChar": 29
+      },
+      "revId": "4d43f22c0a6cae9ab2dbfcdf591da19973df7a88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e3840cd7_97429456",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 879,
+      "author": {
+        "id": 1077068
+      },
+      "writtenOn": "2017-11-28T20:22:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dad6cf3_2057d754",
       "range": {
         "startLine": 878,
         "startChar": 0,
