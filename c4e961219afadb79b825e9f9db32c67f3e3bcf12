@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Alex Deymo <deymo@google.com>
+Verified+1: Elliott Hughes <enh@google.com>
+Submitted-by: Elliott Hughes <enh@google.com>
+Submitted-at: Tue, 27 Feb 2018 17:39:26 +0000
+Reviewed-on: https://android-review.googlesource.com/628113
+Project: platform/external/curl
+Branch: refs/heads/master
