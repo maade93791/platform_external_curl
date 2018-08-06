@@ -1,0 +1,8 @@
+Code-Review+2: Tao Bao <tbao@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Elliott Hughes <enh@google.com>
+Submitted-by: Elliott Hughes <enh@google.com>
+Submitted-at: Mon, 06 Aug 2018 19:16:57 +0000
+Reviewed-on: https://android-review.googlesource.com/725957
+Project: platform/external/curl
+Branch: refs/heads/master
