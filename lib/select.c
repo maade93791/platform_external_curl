@@ -99,7 +99,9 @@ int Curl_wait_ms(int timeout_ms)
   do {
     int error;
 #if defined(HAVE_POLL_FINE)
-    r = poll(NULL, 0, pending_ms);
+    /* Need a dummy pointer for poll's non-null 1st parameter. */
+    struct pollfd dummy;
+    r = poll(&dummy, 0, pending_ms);
 #else
     pending_tv.tv_sec = pending_ms / 1000;
     pending_tv.tv_usec = (pending_ms % 1000) * 1000;
