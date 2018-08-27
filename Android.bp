@@ -25,6 +25,8 @@ cc_defaults {
         "-Werror",
         // Bug: http://b/29823425 Disable -Wvarargs for Clang update to r271374
         "-Wno-varargs",
+        // Calling poll(NULL, 0, ...) is okay but clang-tidy reports nonnull error
+        "-Wno-nonnull",
     ],
     local_include_dirs: ["include", "lib"],
     multilib: {
