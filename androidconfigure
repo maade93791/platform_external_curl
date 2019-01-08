@@ -12,8 +12,10 @@ fi
 cd $(dirname "$0")
 
 HOST="arm-linux-androideabi"
-export CC="${ANDROID_TOOLCHAIN}/${HOST}-gcc"
-export LD="${ANDROID_TOOLCHAIN}/${HOST}-ld"
+#export CC="${ANDROID_TOOLCHAIN}/${HOST}-gcc"
+export CC="/tmp/my-toolchain/bin/aarch64-linux-android-clang"
+#export LD="${ANDROID_TOOLCHAIN}/${HOST}-ld"
+export LD="/tmp/my-toolchain/bin/aarch64-linux-android-ld"
 
 T="${ANDROID_BUILD_TOP}"
 CFLAGS=(
