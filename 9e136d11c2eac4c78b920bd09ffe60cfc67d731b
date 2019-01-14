@@ -139,6 +139,24 @@
       "revId": "9e136d11c2eac4c78b920bd09ffe60cfc67d731b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27cea46a_4e859bd8",
+        "filename": "post_update.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-01-14T22:22:40Z",
+      "side": 1,
+      "message": "Made it a message. Since it likely to fail every time.",
+      "parentUuid": "4d6974ae_1715d394",
+      "revId": "9e136d11c2eac4c78b920bd09ffe60cfc67d731b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
