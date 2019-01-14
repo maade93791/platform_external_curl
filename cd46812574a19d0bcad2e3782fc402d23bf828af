@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f821f0c_542dae1f",
+        "filename": ".pc/.quilt_patches",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2019-01-14T22:28:54Z",
+      "side": 1,
+      "message": "what are all these .pc files?",
+      "revId": "cd46812574a19d0bcad2e3782fc402d23bf828af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
