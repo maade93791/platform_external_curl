@@ -16,6 +16,24 @@
       "revId": "cd46812574a19d0bcad2e3782fc402d23bf828af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70d613eb_7f7499df",
+        "filename": ".pc/.quilt_patches",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-01-14T22:47:34Z",
+      "side": 1,
+      "message": "Oops they should be removed.",
+      "parentUuid": "9f821f0c_542dae1f",
+      "revId": "cd46812574a19d0bcad2e3782fc402d23bf828af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
