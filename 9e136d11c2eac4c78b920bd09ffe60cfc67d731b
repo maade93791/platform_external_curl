@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "b2774580_6e8d0a28",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-01-14T22:21:35Z",
+      "side": 1,
+      "message": "Or maybe also patch it.. :)",
+      "parentUuid": "3a59848b_9d11ae8d",
+      "revId": "9e136d11c2eac4c78b920bd09ffe60cfc67d731b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87b58586_1c4ebf64",
         "filename": "lib/curl_config.h",
         "patchSetId": 3
@@ -86,6 +104,24 @@
       "revId": "9e136d11c2eac4c78b920bd09ffe60cfc67d731b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb501e20_e664826c",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 1011,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-01-14T22:21:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87b58586_1c4ebf64",
+      "revId": "9e136d11c2eac4c78b920bd09ffe60cfc67d731b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
