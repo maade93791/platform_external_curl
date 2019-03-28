@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76549ad6_c8aecf01",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-03-28T00:08:34Z",
+      "side": 1,
+      "message": "Not sure whether these excludes are intentional or not...",
+      "revId": "65021c717cb61b56266f98a37e3b5fdf301eed9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
