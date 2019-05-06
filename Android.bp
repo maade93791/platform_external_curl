@@ -75,7 +75,6 @@ cc_library {
             enabled: false,
         },
     },
-    unique_host_soname: true,
 }
 
 cc_binary {
