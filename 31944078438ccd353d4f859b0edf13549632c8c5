@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82dc1939_546b8490",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2019-11-07T23:32:00Z",
+      "side": 1,
+      "message": "why is this showing up as added?",
+      "revId": "31944078438ccd353d4f859b0edf13549632c8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
