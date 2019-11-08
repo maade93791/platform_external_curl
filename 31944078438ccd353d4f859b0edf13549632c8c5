@@ -16,6 +16,24 @@
       "revId": "31944078438ccd353d4f859b0edf13549632c8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3cd7c2a_defa4ad9",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2019-11-08T03:36:44Z",
+      "side": 1,
+      "message": "It is not an add for me... What are you comparing with?",
+      "parentUuid": "82dc1939_546b8490",
+      "revId": "31944078438ccd353d4f859b0edf13549632c8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
