@@ -1,0 +1,92 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000001827345",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1250146?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "874c5167_ee8ea180",
+          "description": "Change to \"lib/smtp.c\"",
+          "replacements": [
+            {
+              "path": "lib/smtp.c",
+              "range": {
+                "startLine": 1744,
+                "startChar": 8,
+                "endLine": 1744,
+                "endChar": 18
+              },
+              "replacement": "conversion"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "730434a8_80bbee9f",
+        "filename": "lib/smtp.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1744,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-03-04T22:54:43Z",
+      "side": 1,
+      "message": "Common typo found: \"convertion\" -- should it be \"conversion\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1744,
+        "startChar": 8,
+        "endLine": 1744,
+        "endChar": 18
+      },
+      "revId": "b51266f7c848ad5d4a3a8afba83d1003e819102e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000001827345",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1250146?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "4ff22307_92c25bb8",
+          "description": "Change to \"lib/smtp.c\"",
+          "replacements": [
+            {
+              "path": "lib/smtp.c",
+              "range": {
+                "startLine": 1747,
+                "startChar": 21,
+                "endLine": 1747,
+                "endChar": 30
+              },
+              "replacement": "separator"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "11a7d28b_a4e17099",
+        "filename": "lib/smtp.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1747,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-03-04T22:54:43Z",
+      "side": 1,
+      "message": "Common typo found: \"seperator\" -- should it be \"separator\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line.",
+      "range": {
+        "startLine": 1747,
+        "startChar": 21,
+        "endLine": 1747,
+        "endChar": 30
+      },
+      "revId": "b51266f7c848ad5d4a3a8afba83d1003e819102e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
