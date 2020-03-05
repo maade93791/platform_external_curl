@@ -1,0 +1,9 @@
+Lint-1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Lint+2: Haibo Huang <hhb@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Elliott Hughes <enh@google.com>
+Submitted-by: Haibo Huang <hhb@google.com>
+Submitted-at: Thu, 05 Mar 2020 20:54:14 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/curl/+/1250146
+Project: platform/external/curl
+Branch: refs/heads/master
