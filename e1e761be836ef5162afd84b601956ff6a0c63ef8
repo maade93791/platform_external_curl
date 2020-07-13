@@ -1,0 +1,193 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "612f3ecb_37506801",
+        "filename": "lib/vtls/keylog.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 35,
+        "startChar": 7,
+        "endLine": 35,
+        "endChar": 13
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f8d3b711_c2e2158c",
+        "filename": "lib/vtls/openssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 283,
+        "startChar": 24,
+        "endLine": 283,
+        "endChar": 30
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "cd78bf9c_cc6a207d",
+        "filename": "lib/vtls/openssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 2823,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 2823,
+        "startChar": 40,
+        "endLine": 2823,
+        "endChar": 46
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5020317f_27f83117",
+        "filename": "lib/vtls/wolfssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 180,
+        "startChar": 49,
+        "endLine": 180,
+        "endChar": 55
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "123958bb_7b9d3c19",
+        "filename": "lib/vtls/wolfssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 190,
+        "startChar": 25,
+        "endLine": 190,
+        "endChar": 31
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d83c61e7_81c872bf",
+        "filename": "lib/vtls/wolfssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 578,
+        "startChar": 50,
+        "endLine": 578,
+        "endChar": 56
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003849892",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1360986?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ad3cc62b_a0375e56",
+        "filename": "lib/vtls/wolfssl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-13T22:15:19Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "range": {
+        "startLine": 589,
+        "startChar": 27,
+        "endLine": 589,
+        "endChar": 33
+      },
+      "revId": "e1e761be836ef5162afd84b601956ff6a0c63ef8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
