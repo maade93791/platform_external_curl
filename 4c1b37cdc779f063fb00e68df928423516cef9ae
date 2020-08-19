@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e23f27a5_d6c069c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-19T20:29:37Z",
+      "side": 1,
+      "message": "i\u0027m assuming you\u0027ll need to regenerate the files first...",
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
