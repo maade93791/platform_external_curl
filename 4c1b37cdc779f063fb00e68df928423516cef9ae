@@ -1,0 +1,139 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004521571",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1405287?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7dc0e12d_e90a336c",
+        "filename": "CHANGES",
+        "patchSetId": 1
+      },
+      "lineNbr": 1070,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-19T20:02:23Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027complex\u0027, \u0027unexpected\u0027, or \u0027placeholder\u0027; see https://developers.google.com/style/inclusive-documentation#ableist-language for more details.",
+      "range": {
+        "startLine": 1070,
+        "startChar": 15,
+        "endLine": 1070,
+        "endChar": 19
+      },
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004521571",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1405287?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b15b6276_a18c3ef3",
+        "filename": "configure",
+        "patchSetId": 1
+      },
+      "lineNbr": 22124,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-19T20:02:23Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027complex\u0027, \u0027unexpected\u0027, or \u0027placeholder\u0027; see https://developers.google.com/style/inclusive-documentation#ableist-language for more details.",
+      "range": {
+        "startLine": 22124,
+        "startChar": 4,
+        "endLine": 22124,
+        "endChar": 9
+      },
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004521571",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1405287?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9c06e1bc_b40c45ef",
+        "filename": "configure",
+        "patchSetId": 1
+      },
+      "lineNbr": 22168,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-19T20:02:23Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027complex\u0027, \u0027unexpected\u0027, or \u0027placeholder\u0027; see https://developers.google.com/style/inclusive-documentation#ableist-language for more details.",
+      "range": {
+        "startLine": 22168,
+        "startChar": 4,
+        "endLine": 22168,
+        "endChar": 9
+      },
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004521571",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1405287?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "08ece9e9_6b1e2f44",
+        "filename": "src/tool_hugehelp.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 3586,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-19T20:02:23Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027they\u0027, \u0027them\u0027, or \u0027person\u0027; see https://developers.google.com/style/word-list#gender for more details.",
+      "range": {
+        "startLine": 3586,
+        "startChar": 76,
+        "endLine": 3586,
+        "endChar": 79
+      },
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004521571",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1405287?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8f0d88c3_bcdc3a5a",
+        "filename": "tests/libtest/lib557.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1540,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-08-19T20:02:23Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027valid\u0027, \u0027validity check\u0027 or \u0027initial check\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 1540,
+        "startChar": 17,
+        "endLine": 1540,
+        "endChar": 23
+      },
+      "revId": "4c1b37cdc779f063fb00e68df928423516cef9ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
