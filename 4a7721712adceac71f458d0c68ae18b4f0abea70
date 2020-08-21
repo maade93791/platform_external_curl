@@ -52,6 +52,23 @@
       "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2dcacad1_42165d12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-08-21T20:41:08Z",
+      "side": 1,
+      "message": "The affected test seems to check the max redirection of 10 times. And the curl API is called here\nhttps://source.corp.google.com/aosp-master/system/update_engine/libcurl_http_fetcher.cc;l\u003d258\n\nLet me check if the new curl library changes the behavior of CURLOPT_MAXREDIRS",
+      "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
