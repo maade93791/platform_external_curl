@@ -16,6 +16,24 @@
       "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bdd939f6_1b7c136c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307957
+      },
+      "writtenOn": "2020-08-21T18:40:07Z",
+      "side": 1,
+      "message": "There are some related changes in transfer.c. Upstream bug?",
+      "parentUuid": "72958446_1b2da765",
+      "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
