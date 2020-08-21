@@ -34,6 +34,24 @@
       "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c95ca255_4f1aefa9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-21T18:49:07Z",
+      "side": 1,
+      "message": "i don\u0027t know enough to know whether this is an upstream bug or just a change that breaks an implicit assumption in update_engine...\n\n+folks who know more about this code. (test failure here: https://android-build.googleplex.com/builds/tests/view?invocationId\u003dI38400005668483399\u0026redirect\u003dhttp://sponge2/74bfdc21-f96d-4ac0-a90c-08cd770e15a4 )",
+      "parentUuid": "bdd939f6_1b7c136c",
+      "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
