@@ -69,6 +69,23 @@
       "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf59d88c_2334b1ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2020-08-21T21:24:40Z",
+      "side": 1,
+      "message": "It indeed relates to the change in transfer.c And it allows 5 redirections at max.\n\n--8\u003c------8\u003c------8\u003c------8\u003c----\n[0821/202756.383434:INFO:test_http_server.cc(112)] URL: /redirect/302/download/1000\n[0821/202756.383447:INFO:test_http_server.cc(146)] host attribute: 127.0.0.1:37061\n[0821/202756.383459:WARNING:test_http_server.cc(148)] ignoring HTTP attribute: `Accept: */*\u0027\n[0821/202756.383471:INFO:test_http_server.cc(529)] pid(21905): handling url /redirect/302/download/1000\n[0821/202756.383482:INFO:test_http_server.cc(390)] Redirecting...\n[0821/202756.383493:INFO:test_http_server.cc(402)] Code: 302 Found\n[0821/202756.383503:INFO:test_http_server.cc(403)] New URL: http://127.0.0.1:37061/download/1000\n[0821/202756.383580:INFO:test_http_server.cc(654)] pid(21905): waiting to accept new connection\n* Mark bundle as not supporting multiuse\n\u003c HTTP/1.1 302 Found\n\u003c Location: http://127.0.0.1:37061/download/1000\n* Connection #5 to host 127.0.0.1 left intact\n* Issue another request to this URL: \u0027http://127.0.0.1:37061/download/1000\u0027\n* Found bundle for host 127.0.0.1: 0xb40000715fa8f290 [serially]\n* Re-using existing connection! (#5) with host 127.0.0.1\n* Connected to 127.0.0.1 (127.0.0.1) port 37061 (#5)\n\u003e GET /download/1000 HTTP/1.1\nHost: 127.0.0.1:37061\nAccept: */*\n\n* Connection died, tried 5 times before giving up\n* Closing connection 5\n[INFO:libcurl_http_fetcher.cc(486)] HTTP response code: 302\n[INFO:libcurl_http_fetcher.cc(542)] Transfer resulted in an error (302), 0 bytes downloaded\n[INFO:libcurl_http_fetcher.cc(556)] No further proxies, indicating transfer complete\n[INFO:multi_range_http_fetcher.cc(172)] Received transfer complete.\n[INFO:multi_range_http_fetcher.cc(129)] TransferEnded w/ code 302\n[INFO:multi_range_http_fetcher.cc(163)] Done w/ all transfers\nsystem/update_engine/common/http_fetcher_unittest.cc:1006: Failure\nExpected equality of these values:\n  expected_successful_\n",
+      "revId": "4a7721712adceac71f458d0c68ae18b4f0abea70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
