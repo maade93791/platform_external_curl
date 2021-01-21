@@ -1,3 +1,14 @@
+package {
+    default_applicable_licenses: ["external_curl_license"],
+}
+
+license {
+    name: "external_curl_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-BSD","SPDX-license-identifier-ISC","SPDX-license-identifier-MIT","SPDX-license-identifier-OpenSSL","legacy_permissive","legacy_unencumbered"],
+    license_text: ["COPYING"],
+}
+
 cc_defaults {
     name: "curl_common_defaults",
     cflags: [
