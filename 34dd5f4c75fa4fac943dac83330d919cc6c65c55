@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af6b9d23_28d41db5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T20:29:59Z",
+      "side": 1,
+      "message": "not in this CL, but i do wonder whether it\u0027s time for another pass through the configuration (and `./androidconfigure`) to see if there\u0027s more stuff we can disable?",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "725ca529_d56a677a",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T20:29:59Z",
+      "side": 1,
+      "message": "anyone know if we actually need this, or should disable it?",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22795853_1b0d9aa2",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T20:29:59Z",
+      "side": 1,
+      "message": "anyone know if we actually need this, or should disable it?",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e77367ba_7dbb9003",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T20:29:59Z",
+      "side": 1,
+      "message": "anyone know if we actually need this, or should disable it?",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
