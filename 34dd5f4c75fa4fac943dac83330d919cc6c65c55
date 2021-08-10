@@ -37,6 +37,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f01d769d_2682e38f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T21:00:18Z",
+      "side": 1,
+      "message": "(at this point i realize that despite the fact that you OTA guys are the only users of this, you\u0027re not in OWNERS... i\u0027ll send a separate CL to fix that!)",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "725ca529_d56a677a",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
@@ -66,6 +83,24 @@
       "side": 1,
       "message": "hmm, seems the old version has ALTSVC enabled. Though I don\u0027t think the OTA server needs this...",
       "parentUuid": "725ca529_d56a677a",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff624181_357530b1",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-10T21:00:18Z",
+      "side": 1,
+      "message": "i think the ability to disable this is new?\n\nbut, yeah, we should look at the ones like MQTT and NETRC that i assume we don\u0027t need but have never bothered to explicitly turn off.",
+      "parentUuid": "d85a7486_4304b77c",
       "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
