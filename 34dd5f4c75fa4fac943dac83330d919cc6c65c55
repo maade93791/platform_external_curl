@@ -107,6 +107,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d3afb3aa_38425330",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1088085
+      },
+      "writtenOn": "2021-08-10T21:04:05Z",
+      "side": 1,
+      "message": "Oh, I find it\u0027s in L959 of the old version. But it seems to be on by default\n/* to enable alt-svc */\n/* #undef USE_ALTSVC */",
+      "parentUuid": "ff624181_357530b1",
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "22795853_1b0d9aa2",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
