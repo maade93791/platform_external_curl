@@ -148,6 +148,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8617072e_751b8a02",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-08-11T15:17:01Z",
+      "side": 1,
+      "message": "that\u0027s wrong upstream though. i\u0027m just trying to take an update to catch up on a year\u0027s worth of fixes :-)",
+      "parentUuid": "f5240a5b_039d807e",
+      "range": {
+        "startLine": 46,
+        "startChar": 11,
+        "endLine": 46,
+        "endChar": 18
+      },
+      "revId": "34dd5f4c75fa4fac943dac83330d919cc6c65c55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "22795853_1b0d9aa2",
         "filename": "lib/curl_config.h",
         "patchSetId": 2
