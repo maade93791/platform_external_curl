@@ -16,6 +16,24 @@
       "message": "(i\u0027d forgotten to hit submit until now, but) https://android-review.googlesource.com/c/platform/external/curl/+/1792488 updated us to 7.78.0...",
       "revId": "57249c1279098a549485687e68147e191d3f3a14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b5fce4f_9770634d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1682889
+      },
+      "writtenOn": "2021-08-12T21:07:50Z",
+      "side": 1,
+      "message": "Done, I\u0027ve rebased and updated the version in the CPE.",
+      "parentUuid": "63bb0e3b_ee12efb4",
+      "revId": "57249c1279098a549485687e68147e191d3f3a14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
