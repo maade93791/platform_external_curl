@@ -94,7 +94,7 @@ static CURLcode add_certs_to_store(HCERTSTORE trust_store,
   int num_certs = 0;
   size_t END_CERT_LEN;
 
-  ca_file_tstr = Curl_convert_UTF8_to_tchar(ca_file);
+  ca_file_tstr = Curl_convert_UTF8_to_wchar(ca_file);
   if(!ca_file_tstr) {
     failf(data,
           "schannel: invalid path name for CA file '%s': %s",
@@ -108,7 +108,8 @@ static CURLcode add_certs_to_store(HCERTSTORE trust_store,
    * optimizes for the common case where the CA file will be relatively
    * small ( < 1 MiB ).
    */
-  ca_file_handle = CreateFile(ca_file_tstr,
+  fprintf(stderr, "trying to open ca file %s\n", ca_file);
+  ca_file_handle = CreateFileW(ca_file_tstr,
                               GENERIC_READ,
                               0,
                               NULL,
