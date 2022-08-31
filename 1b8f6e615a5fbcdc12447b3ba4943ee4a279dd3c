@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef37f10b_936efb23",
+        "filename": "configure.ac",
+        "patchSetId": 1
+      },
+      "lineNbr": 3201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-08-31T17:17:40Z",
+      "side": 1,
+      "message": "between this change...",
+      "revId": "1b8f6e615a5fbcdc12447b3ba4943ee4a279dd3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a929953c_43845ca9",
+        "filename": "configure.ac",
+        "patchSetId": 1
+      },
+      "lineNbr": 3441,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-08-31T17:17:40Z",
+      "side": 1,
+      "message": "...and these changes, i\u0027d expect we probably need to regenerate the config.h file?\n\ngiven that this passes presubmit though, and \"external_updater doesn\u0027t really do the post-update.sh side of things well [and we haven\u0027t set up many projects with post-update.sh anyway]\", i think this is probably fine to ignore for now ... improving that stuff is already on your to-do list :-)",
+      "revId": "1b8f6e615a5fbcdc12447b3ba4943ee4a279dd3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
