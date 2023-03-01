@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (65cf77 Merge "Upgrade curl to curl-7_87_0")
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -137,3 +138,5 @@ LOCAL_LICENSE_KINDS := SPDX-license-identifier-MIT
 LOCAL_LICENSE_CONDITIONS := notice
 LOCAL_NOTICE_FILE := $(LOCAL_PATH)/../../COPYING
 include $(BUILD_EXECUTABLE)
+=======
+>>>>>>> BRANCH (046209 RELEASE-NOTES: synced)
