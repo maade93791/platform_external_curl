@@ -33,6 +33,24 @@
       "message": "we don\u0027t actually set `_FILE_OFFSET_BITS\u003d64` in Android.bp, so this isn\u0027t true for 32-bit. #undef it like SIZEOF_LONG_LONG above?",
       "revId": "f1b2ab3c05b504da6c811c24ec1ee9b6dc9ea9f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d720b0b_bbb9b49d",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 807,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2023-03-15T20:37:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "993496ac_992e26e6",
+      "revId": "f1b2ab3c05b504da6c811c24ec1ee9b6dc9ea9f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
