@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fde6fb80_3c0db93a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-03-15T20:32:29Z",
+      "side": 1,
+      "message": "(otherwise lgtm)",
+      "revId": "f1b2ab3c05b504da6c811c24ec1ee9b6dc9ea9f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "993496ac_992e26e6",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 807,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-03-15T20:32:29Z",
+      "side": 1,
+      "message": "we don\u0027t actually set `_FILE_OFFSET_BITS\u003d64` in Android.bp, so this isn\u0027t true for 32-bit. #undef it like SIZEOF_LONG_LONG above?",
+      "revId": "f1b2ab3c05b504da6c811c24ec1ee9b6dc9ea9f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
