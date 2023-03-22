@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (208685 Merge "Fix tag for:http://b/266794643 bugid:http://b/2667946)
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -137,3 +138,5 @@ LOCAL_LICENSE_KINDS := SPDX-license-identifier-MIT
 LOCAL_LICENSE_CONDITIONS := notice
 LOCAL_NOTICE_FILE := $(LOCAL_PATH)/../../COPYING
 include $(BUILD_EXECUTABLE)
+=======
+>>>>>>> BRANCH (b16d1f RELEASE-NOTES: synced)
