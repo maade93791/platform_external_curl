@@ -16,6 +16,46 @@
       "message": "good game",
       "revId": "21fc0f38843a3a78cb128664b39ca8b9cf4d05cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c35b9c3_9b719d29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-05-17T18:56:54Z",
+      "side": 1,
+      "message": "otherwise lgtm.",
+      "revId": "21fc0f38843a3a78cb128664b39ca8b9cf4d05cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "300642a4_174348b7",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-05-17T18:56:54Z",
+      "side": 1,
+      "message": "did you just copy \u0026 paste this from expat? i don\u0027t think curl has a HAVE_ARC4RANDOM_BUF check?",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 153,
+        "endChar": 6
+      },
+      "revId": "21fc0f38843a3a78cb128664b39ca8b9cf4d05cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
