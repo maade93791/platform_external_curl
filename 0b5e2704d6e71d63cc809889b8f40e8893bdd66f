@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57c38362_3fcd8c1b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-05-17T19:55:13Z",
+      "side": 1,
+      "message": "(if you assume that by the time you ever read the `git log` for this, you\u0027ll have forgotten what happened here, it\u0027s usually a good idea to say _why_ rather than _what_ in a checkin comment. it\u0027s kind of assumed that you think you\u0027re fixing a thing [who _deliberately_ checks in _breakages_? :-) ], so something like \"remove accidental copy \u0026 paste from expat\u0027s config.h\" will help future-you understand why present-you (a) added this and then (b) removed it later the same day.)",
+      "revId": "0b5e2704d6e71d63cc809889b8f40e8893bdd66f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
