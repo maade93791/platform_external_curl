@@ -56,6 +56,30 @@
       },
       "revId": "21fc0f38843a3a78cb128664b39ca8b9cf4d05cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36b8da38_2cd74b5f",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2023-07-05T15:49:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "300642a4_174348b7",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 153,
+        "endChar": 6
+      },
+      "revId": "21fc0f38843a3a78cb128664b39ca8b9cf4d05cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
