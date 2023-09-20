@@ -34,6 +34,24 @@
       "parentUuid": "09c1517c_7dbe59d2",
       "revId": "df520272fd544a4b94e80309cc0c03eb256fbf0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58b65b91_c0233cfa",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-09-20T19:09:20Z",
+      "side": 1,
+      "message": "yeah, i\u0027d report those upstream (or just send them fixes)... size_t should use %zu. timediff_t is a curl thing, that it looks like they have CURL_FORMAT_CURL_OFF_T for? (since timediff_t seems to be another name for curl_off_t?)",
+      "parentUuid": "ce19a0d5_33c5e6d5",
+      "revId": "df520272fd544a4b94e80309cc0c03eb256fbf0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
