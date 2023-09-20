@@ -16,6 +16,24 @@
       "message": "what was the specific failure? worth reporting upstream?",
       "revId": "df520272fd544a4b94e80309cc0c03eb256fbf0e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce19a0d5_33c5e6d5",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2023-09-20T19:03:31Z",
+      "side": 1,
+      "message": "format specifies type \u0027unsigned long\u0027 but the argument has type \u0027size_t\u0027 (aka \u0027unsigned int\u0027) and format specifies type \u0027long\u0027 but the argument has type \u0027timediff_t\u0027 (aka \u0027long long\u0027)",
+      "parentUuid": "09c1517c_7dbe59d2",
+      "revId": "df520272fd544a4b94e80309cc0c03eb256fbf0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
