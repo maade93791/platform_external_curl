@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09c1517c_7dbe59d2",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-09-20T18:50:42Z",
+      "side": 1,
+      "message": "what was the specific failure? worth reporting upstream?",
+      "revId": "df520272fd544a4b94e80309cc0c03eb256fbf0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
