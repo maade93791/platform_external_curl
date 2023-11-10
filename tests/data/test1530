@@ -13,11 +13,19 @@ none
 http
 </features>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 <name>
 CURLOPT_OPENSOCKETFUNCTION returns bad socket
 </name>
+=======
+lib1530
+</tool>
+ <name>
+CURLOPT_OPENSOCKETFUNCTION returns bad socket
+ </name>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 
 # it should be detected and an error should be reported

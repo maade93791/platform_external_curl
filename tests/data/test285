@@ -12,6 +12,7 @@ TFTP WRQ
 <server>
 tftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TFTP send
 </name>
@@ -42,6 +43,38 @@ tsize = 32
 blksize = 512
 timeout = 10
 filename = /test%TESTNUMBER.txt
+=======
+ <name>
+TFTP send
+ </name>
+ <command>
+-T log/test285.txt tftp://%HOSTIP:%TFTPPORT//
+</command>
+<file name="log/test285.txt">
+a chunk of
+data
+sent
+ to server
+</file>
+</client>
+
+#
+# Verify pseudo protocol after the test has been "shot"
+<verify>
+<upload>
+a chunk of
+data
+sent
+ to server
+</upload>
+<protocol>
+opcode: 2
+mode: octet
+tsize: 32
+blksize: 512
+timeout: 6
+filename: /test285.txt
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 </verify>
 </testcase>

@@ -1,6 +1,7 @@
 <testcase>
 <info>
 <keywords>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 curl_strequal
 </keywords>
 </info>
@@ -18,4 +19,28 @@ lib%TESTNUMBER
 curl_strequal tests
 </name>
 </client>
+=======
+unittest
+curl_strcasecompare
+</keywords>
+</info>
+
+#
+# Client-side
+<client>
+<server>
+none
+</server>
+<features>
+unittest
+</features>
+ <name>
+curl_strcasecompare unit tests
+ </name>
+<tool>
+unit1301
+</tool>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

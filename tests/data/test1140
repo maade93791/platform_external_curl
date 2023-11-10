@@ -14,6 +14,7 @@ documentation
 none
 </server>
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Verify the nroff of man pages
 </name>
@@ -28,5 +29,15 @@ Verify the nroff of man pages
 OK
 </stdout>
 </verify>
+=======
+ <name>
+Verify the nroff of man pages
+ </name>
+
+<command type="perl">
+%SRCDIR/nroff-scan.pl %SRCDIR/../docs/ %SRCDIR/../docs/libcurl/*.3 %SRCDIR/../docs/libcurl/opts/*.3 %SRCDIR/../docs/*.1
+</command>
+</client>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 </testcase>

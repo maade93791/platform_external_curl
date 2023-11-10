@@ -10,6 +10,7 @@ HTTP GET
 # Client-side
 <client>
 <features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 Schannel
 </features>
 <server>
@@ -20,6 +21,18 @@ Disable certificate revocation checks
 </name>
 <command>
 --ssl-no-revoke -I https://revoked.badssl.com/
+=======
+WinSSL
+</features>
+<server>
+none
+</server>
+ <name>
+Disable certificate revocation checks
+ </name>
+ <command>
+--ssl-no-revoke -I https://revoked.grc.com/
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

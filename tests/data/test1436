@@ -38,6 +38,7 @@ unix-sockets
 <server>
 http-unix
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 HTTP requests with multiple connections over Unix socket
 </name>
@@ -61,6 +62,31 @@ Accept: */*
 GET /%TESTNUMBER0003 HTTP/1.1
 Host: one.example.com
 User-Agent: curl/%VERSION
+=======
+ <name>
+HTTP requests with multiple connections over Unix socket
+ </name>
+ <command>
+--unix-socket %HTTPUNIXPATH http://one.example.com/14360001 http://two.example.com/14360002 http://one.example.com/14360003
+</command>
+</client>
+
+<verify>
+<strip>
+^User-Agent:.*
+</strip>
+<protocol>
+GET /14360001 HTTP/1.1
+Host: one.example.com
+Accept: */*
+
+GET /14360002 HTTP/1.1
+Host: two.example.com
+Accept: */*
+
+GET /14360003 HTTP/1.1
+Host: one.example.com
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 Accept: */*
 
 </protocol>

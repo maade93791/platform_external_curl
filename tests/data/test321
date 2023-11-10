@@ -15,9 +15,15 @@ httptls+srp
 <features>
 TLS-SRP
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TLS-SRP with bad username and password
 </name>
+=======
+ <name>
+TLS-SRP with bad username and password
+ </name>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <command>
 --insecure --tlsauthtype SRP --tlsuser baduser --tlspassword badpass https://%HOSTIP:%HTTPTLSPORT
 </command>

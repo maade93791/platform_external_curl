@@ -38,6 +38,7 @@ REPLY ACCT 230 Thank-you for the ACCT
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP --ftp-account on ACCT request
 </name>
@@ -55,6 +56,25 @@ PASS ftp@example.com
 ACCT data for acct
 PWD
 CWD %TESTNUMBER
+=======
+ <name>
+FTP --ftp-account on ACCT request
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/294/ --ftp-account "data for acct"
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+ACCT data for acct
+PWD
+CWD 294
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 EPSV
 TYPE A
 LIST

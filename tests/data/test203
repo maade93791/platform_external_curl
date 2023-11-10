@@ -21,6 +21,7 @@ moo
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 file:/path URL with a single slash
 </name>
@@ -32,6 +33,19 @@ MSYS2_ARG_CONV_EXCL=file:
 file:%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt
 </command>
 <file name="%LOGDIR/test%TESTNUMBER.txt">
+=======
+ <name>
+file:/path URL with a single slash
+ </name>
+<setenv>
+# Needed for MSYS2 to not convert
+MSYS2_ARG_CONV_EXCL=file:
+</setenv>
+<command option="no-include">
+file:%FILE_PWD/log/test203.txt
+</command>
+<file name="log/test203.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 foo
    bar
 bar

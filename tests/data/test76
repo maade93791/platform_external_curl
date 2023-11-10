@@ -18,6 +18,7 @@ none
 <features>
 http
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 HTTP, -O with no file name part in the URL
 </name>
@@ -29,6 +30,22 @@ http://%HOSTIP:%NOLISTENPORT/%TESTNUMBER/ -O
 #
 # Verify data after the test has been "shot"
 <verify>
+=======
+ <name>
+HTTP, -O with no file name part in the URL
+ </name>
+ <command option="no-output">
+http://%HOSTIP:%HTTPPORT/76/ -O
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<strip>
+^User-Agent:.*
+</strip>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <errorcode>
 23
 </errorcode>

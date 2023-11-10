@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 c: Copyright (C) Daniel Stenberg, <daniel@haxx.se>, et al.
 SPDX-License-Identifier: curl
 Long: login-options
@@ -23,3 +24,19 @@ curl uses the plain (not SASL) LOGIN IMAP command even if the server
 advertises SASL authentication. Care should be taken in using this option, as
 it sends your password over the network in plain text. This does not work if
 the IMAP server disables the plain LOGIN (e.g. to prevent password snooping).
+=======
+Long: login-options
+Arg: <options>
+Protocols: IMAP POP3 SMTP
+Help: Server login options
+Added: 7.34.0
+---
+Specify the login options to use during server authentication.
+
+You can use the login options to specify protocol specific options that may
+be used during authentication. At present only IMAP, POP3 and SMTP support
+login options. For more information about the login options please see
+RFC 2384, RFC 5092 and IETF draft draft-earhart-url-smtp-00.txt
+
+If this option is used several times, the last one will be used.
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)

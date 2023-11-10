@@ -22,6 +22,7 @@ NODATACONN421
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP PORT and 421 on download
 </name>
@@ -44,6 +45,30 @@ EPRT |1|
 TYPE I
 SIZE %TESTNUMBER
 RETR %TESTNUMBER
+=======
+ <name>
+FTP PORT and 421 on download
+ </name>
+ <command>
+--max-time %FTPTIME2 ftp://%HOSTIP:%FTPPORT/1207 -P -
+</command>
+
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<strippart>
+s/^EPRT \|1\|(.*)/EPRT \|1\|/
+</strippart>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+PWD
+EPRT |1|
+TYPE I
+SIZE 1207
+RETR 1207
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 <errorcode>

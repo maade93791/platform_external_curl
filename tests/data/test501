@@ -19,6 +19,7 @@ http
 </features>
 # tool is what to use instead of 'curl'
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 
@@ -27,6 +28,16 @@ simple libcurl attempt operation without URL set
 </name>
 <command>
 http://%HOSTIP:%NOLISTENPORT/%TESTNUMBER
+=======
+lib501
+</tool>
+
+ <name>
+simple libcurl attempt operation without URL set
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT/501
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

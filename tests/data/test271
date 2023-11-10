@@ -23,6 +23,7 @@ returned
 <server>
 tftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TFTP retrieve
 </name>
@@ -43,6 +44,26 @@ mode = octet
 tsize = 0
 blksize = 512
 filename = /%TESTNUMBER
+=======
+ <name>
+TFTP retrieve
+ </name>
+ <command>
+tftp://%HOSTIP:%TFTPPORT//271
+</command>
+</client>
+
+#
+# Verify pseudo protocol after the test has been "shot"
+<verify>
+<protocol>
+opcode: 1
+mode: octet
+tsize: 0
+blksize: 512
+timeout: 6
+filename: /271
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 </verify>
 </testcase>

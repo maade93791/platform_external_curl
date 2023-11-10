@@ -17,12 +17,21 @@ curlx_tvdiff
 <server>
 none
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <features>
 unittest
 </features>
 <name>
 curlx_tvdiff
 </name>
+=======
+<name>
+curlx_tvdiff
+</name>
+<tool>
+unit1323
+</tool>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 
 #

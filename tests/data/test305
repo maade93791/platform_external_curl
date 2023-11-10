@@ -15,6 +15,7 @@ SSL
 <server>
 https
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 insecure HTTPS without permission
 </name>
@@ -25,6 +26,21 @@ https://%HOSTIP:%HTTPSPORT/want/%TESTNUMBER --cacert moooo
 
 # Verify data after the test has been "shot"
 <verify>
+=======
+ <name>
+insecure HTTPS without permission
+ </name>
+ <command>
+https://%HOSTIP:%HTTPSPORT/want/305 --cacert moooo
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<strip>
+^User-Agent:.*
+</strip>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <errorcode>
 77
 </errorcode>

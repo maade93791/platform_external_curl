@@ -14,10 +14,23 @@ none
 </server>
 <features>
 unittest
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 DoH
 </features>
 <name>
 DOH
 </name>
 </client>
+=======
+http/2
+</features>
+ <name>
+DOH
+ </name>
+<tool>
+unit1650
+</tool>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

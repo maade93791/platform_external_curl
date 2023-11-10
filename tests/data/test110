@@ -26,6 +26,7 @@ REPLY EPSV 500 no such command
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP download resume with set limit
 </name>
@@ -46,6 +47,28 @@ TYPE I
 SIZE %TESTNUMBER
 REST 20
 RETR %TESTNUMBER
+=======
+ <name>
+FTP download resume with set limit
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/110 -C 20
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+PWD
+EPSV
+PASV
+TYPE I
+SIZE 110
+REST 20
+RETR 110
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 </verify>

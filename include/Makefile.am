@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -24,5 +25,10 @@
 SUBDIRS = curl
 
 EXTRA_DIST = README.md
+=======
+SUBDIRS = curl
+
+EXTRA_DIST = README
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 AUTOMAKE_OPTIONS = foreign no-dependencies

@@ -37,6 +37,7 @@ ftp
 </server>
 # tool is what to use instead of 'curl'
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 
@@ -65,6 +66,36 @@ CWD /
 EPSV
 TYPE A
 LIST path/to/the/file/%TESTNUMBER.
+=======
+lib539
+</tool>
+
+ <name>
+Two FTP fetches using different CURLOPT_FTP_FILEMETHOD
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/path/to/the/file/539
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+PWD
+CWD path/to/the/file
+EPSV
+TYPE I
+SIZE 539
+RETR 539
+SYST
+CWD /
+EPSV
+TYPE A
+LIST path/to/the/file/539./
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 </verify>

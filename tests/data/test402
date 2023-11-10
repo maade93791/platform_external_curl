@@ -15,11 +15,19 @@ SSL
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP SSL required on non-SSL server
 </name>
 <command>
 -k --ftp-ssl-reqd ftp://%HOSTIP:%FTPPORT/%TESTNUMBER
+=======
+ <name>
+FTP SSL required on non-SSL server
+ </name>
+ <command>
+-k --ftp-ssl-reqd ftp://%HOSTIP:%FTPPORT/402
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

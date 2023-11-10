@@ -12,6 +12,7 @@ multi
 none
 </server>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 <name>
@@ -25,6 +26,21 @@ http://%HOSTIP:%NOLISTENPORT/path/%TESTNUMBER
 # Verify data after the test has been "shot"
 <verify>
 <file name="%LOGDIR/stdout%TESTNUMBER">
+=======
+lib1508
+</tool>
+ <name>
+Close a multi handle without using it
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT/path/1508
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<file name="log/stdout1508">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 We are done
 </file>
 </verify>

@@ -16,5 +16,11 @@ unittest
 <name>
 infof
 </name>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
+=======
+<tool>
+unit1652
+</tool>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 </testcase>

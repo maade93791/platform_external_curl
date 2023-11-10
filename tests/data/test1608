@@ -14,10 +14,22 @@ none
 </server>
 <features>
 unittest
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 shuffle-dns
 </features>
 <name>
 verify DNS shuffling
 </name>
 </client>
+=======
+</features>
+ <name>
+verify DNS shuffling
+ </name>
+<tool>
+unit1608
+</tool>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

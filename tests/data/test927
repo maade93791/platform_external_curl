@@ -23,6 +23,7 @@ CUSTOMREQUEST
 <server>
 smtp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 SMTP mailing list EXPN (CUSTOMREQUEST)
 </name>
@@ -36,6 +37,21 @@ smtp://%HOSTIP:%SMTPPORT/%TESTNUMBER --mail-rcpt Friends -X EXPN
 <verify>
 <protocol>
 EHLO %TESTNUMBER
+=======
+ <name>
+SMTP mailing list EXPN (CUSTOMREQUEST)
+ </name>
+ <command>
+smtp://%HOSTIP:%SMTPPORT/927 --mail-rcpt Friends -X EXPN
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+EHLO 927
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 EXPN Friends
 QUIT
 </protocol>

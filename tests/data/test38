@@ -24,6 +24,7 @@ todelooooo lalalala yada yada, we know nothing about ranges ;-)
 <server>
 http
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 HTTP resume request without server supporting it
 </name>
@@ -52,6 +53,38 @@ Accept: */*
 
 # the download target file must remain untouched
 <file name="%LOGDIR/fewl%TESTNUMBER.txt">
+=======
+ <name>
+HTTP resume request without server supporting it
+ </name>
+ <command option="no-output">
+http://%HOSTIP:%HTTPPORT/want/38 -C - --no-include -o log/fewl38.txt
+</command>
+<file name="log/fewl38.txt">
+This text is here to simulate a partly downloaded file to resume
+download on.
+</file>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<errorcode>
+33
+</errorcode>
+<strip>
+^User-Agent:.*
+</strip>
+<protocol>
+GET /want/38 HTTP/1.1
+Host: %HOSTIP:%HTTPPORT
+Range: bytes=78-
+Accept: */*
+
+</protocol>
+
+# the download target file must remain untouched
+<file name="log/fewl38.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 This text is here to simulate a partly downloaded file to resume
 download on.
 </file>

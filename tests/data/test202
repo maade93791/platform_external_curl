@@ -16,6 +16,7 @@ FILE
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 two file:// URLs to stdout
 </name>
@@ -23,6 +24,15 @@ two file:// URLs to stdout
 file://localhost%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt FILE://localhost%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt
 </command>
 <file name="%LOGDIR/test%TESTNUMBER.txt">
+=======
+ <name>
+two file:// URLs to stdout
+ </name>
+<command option="no-include">
+file://localhost/%PWD/log/test202.txt FILE://localhost/%PWD/log/test202.txt
+</command>
+<file name="log/test202.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 contents in a single file
 </file>
 </client>

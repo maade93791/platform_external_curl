@@ -8,6 +8,7 @@ SMB
 #
 # Server-side
 <reply>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <data nocheck="yes">
 Basic SMB test complete
 </data>
@@ -39,5 +40,31 @@ python3 -c "__import__('pkgutil').find_loader('impacket') or (__import__('sys').
 <stdout>
 Basic SMB test complete
 </stdout>
+=======
+<data>Basic SMB test complete</data>
+</reply>
+
+#
+# Client-side
+<client>
+<server>
+smb
+</server>
+<features>
+smb
+</features>
+ <name>
+Basic SMB request
+ </name>
+ <command>
+-u 'curltest:curltest' smb://%HOSTIP:%SMBPORT/TESTS/1451
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<stdout>Basic SMB test complete</stdout>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </verify>
 </testcase>

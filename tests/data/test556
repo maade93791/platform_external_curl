@@ -25,6 +25,7 @@ Connection: close
 http
 </server>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 <name>
@@ -40,6 +41,26 @@ http://%HOSTIP:%HTTPPORT
 <verify>
 <protocol>
 GET /%TESTNUMBER HTTP/1.1
+=======
+lib556
+</tool>
+ <name>
+send and recv HTTP
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<strip>
+^User-Agent:.*
+</strip>
+<protocol>
+GET /556 HTTP/1.2
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 Host: ninja
 
 </protocol>

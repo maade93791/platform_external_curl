@@ -2,6 +2,7 @@
 <info>
 <keywords>
 FTP
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 retry
 </keywords>
 </info>
@@ -23,6 +24,28 @@ FTP transient error, retry request once
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER --retry 1
+=======
+</keywords>
+</info>
+
+# Server-side
+<reply>
+<servercmd>
+REPLY PASS 430 temporarily not available
+</servercmd>
+</reply>
+
+# Client-side
+<client>
+<server>
+ftp
+</server>
+ <name>
+FTP transient error, retry request once
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/196 --retry 1
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

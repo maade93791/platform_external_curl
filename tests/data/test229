@@ -19,11 +19,19 @@ REPLY ACCT 532 bluah!
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP RETR with bad ACCT
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER --ftp-account "one count"
+=======
+ <name>
+FTP RETR with bad ACCT
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/229 --ftp-account "one count"
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

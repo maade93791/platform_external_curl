@@ -19,6 +19,7 @@ CUSTOMREQUEST
 <server>
 pop3
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 POP3 DELE message (CUSTOMREQUEST)
 </name>
@@ -35,6 +36,24 @@ CAPA
 USER user
 PASS secret
 DELE %TESTNUMBER
+=======
+ <name>
+POP3 DELE message (CUSTOMREQUEST)
+ </name>
+ <command>
+pop3://%HOSTIP:%POP3PORT/858 -u user:secret -X DELE -I
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+CAPA
+USER user
+PASS secret
+DELE 858
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 </verify>

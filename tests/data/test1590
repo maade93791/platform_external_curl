@@ -28,6 +28,7 @@ body
 #
 # Client-side
 <client>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <features>
 Mime
 </features>
@@ -45,6 +46,22 @@ lib1553
 # it is important this uses a host name that resolves successfully
 <command>
 imap://localhost:%IMAPPORT/%TESTNUMBER
+=======
+<server>
+imap
+</server>
+ <name>
+IMAP cleanup before a connection was created
+ </name>
+# tool is what to use instead of 'curl'
+<tool>
+lib1553
+</tool>
+
+# it is important this uses a host name that resolves successfully
+<command>
+imap://localhost:%IMAPPORT/1590
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

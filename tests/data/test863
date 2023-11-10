@@ -19,10 +19,17 @@ CUSTOMREQUEST
 <server>
 pop3
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 POP3 RSET (CUSTOMREQUEST)
 </name>
 <command>
+=======
+ <name>
+POP3 RSET (CUSTOMREQUEST)
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 pop3://%HOSTIP:%POP3PORT -u user:secret -X RSET -I
 </command>
 </client>

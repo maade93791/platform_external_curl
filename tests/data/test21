@@ -13,6 +13,7 @@ multiple HTTP requests
 
 # Client-side
 <client>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <features>
 Mime
 </features>
@@ -23,6 +24,15 @@ http
 use curl with multiple request methods
 </name>
 <command>
+=======
+<server>
+http
+</server>
+ <name>
+use curl with multiple request methods
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 -I -d FOOO -F moo=moo localhost
 </command>
 </client>

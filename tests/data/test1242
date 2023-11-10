@@ -23,6 +23,7 @@ returned
 <server>
 tftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TFTP retrieve without TFTP options requests
 </name>
@@ -38,6 +39,23 @@ tftp://%HOSTIP:%TFTPPORT//%TESTNUMBER --tftp-no-options
 opcode = 1
 mode = octet
 filename = /%TESTNUMBER
+=======
+ <name>
+TFTP retrieve without TFTP options requests
+ </name>
+ <command>
+tftp://%HOSTIP:%TFTPPORT//1242 --tftp-no-options
+</command>
+</client>
+
+#
+# Verify pseudo protocol after the test has been "shot"
+<verify>
+<protocol>
+opcode: 1
+mode: octet
+filename: /1242
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 </verify>
 </testcase>

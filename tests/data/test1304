@@ -14,6 +14,7 @@ none
 </server>
 <features>
 unittest
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 netrc
 </features>
 <name>
@@ -27,4 +28,19 @@ machine example.com login admin password passwd
 machine curl.example.com login none password none
 </file>
 </client>
+=======
+</features>
+ <name>
+netrc parsing unit tests
+ </name>
+<tool>
+unit1304
+</tool>
+<file name="log/netrc1304">
+machine example.com login admin password passwd
+machine curl.example.com login none password none
+</file>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

@@ -4,6 +4,7 @@
 unittest
 curl_formadd
 curl_formget
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 FORM
 </keywords>
 </info>
@@ -29,4 +30,30 @@ formpost unit tests
 Piece of the file that is to uploaded as a formpost
 </file>
 </client>
+=======
+</keywords>
+</info>
+
+#
+# Client-side
+<client>
+<server>
+none
+</server>
+<features>
+unittest
+http
+</features>
+ <name>
+formpost unit tests
+ </name>
+<tool>
+unit1308
+</tool>
+<file name="log/test-1308">
+Piece of the file that is to uploaded as a formpost
+</file>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

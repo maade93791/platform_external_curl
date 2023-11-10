@@ -25,6 +25,7 @@ body
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP SELECT UIDVALIDITY Success
 </name>
@@ -40,6 +41,23 @@ IMAP SELECT UIDVALIDITY Success
 A001 CAPABILITY
 A002 LOGIN user secret
 A003 SELECT %TESTNUMBER
+=======
+ <name>
+IMAP SELECT UIDVALIDITY Success
+ </name>
+ <command>
+'imap://%HOSTIP:%IMAPPORT/802;UIDVALIDITY=3857529045/;MAILINDEX=123/;SECTION=TEXT' -u user:secret
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+A001 CAPABILITY
+A002 LOGIN user secret
+A003 SELECT 802
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 A004 FETCH 123 BODY[TEXT]
 A005 LOGOUT
 </protocol>

@@ -18,6 +18,7 @@ none
 </server>
 <features>
 http
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 proxy
 </features>
 <name>
@@ -25,6 +26,14 @@ Provide illegal proxy name
 </name>
 <command>
 --proxy "http://a:b@/x" http://%HOSTIP:%NOLISTENPORT
+=======
+</features>
+ <name>
+Provide illegal proxy name 
+ </name>
+ <command>
+--proxy "http://a:b@/x" http://%HOSTIP:%HTTPPORT
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

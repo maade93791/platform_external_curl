@@ -11,11 +11,19 @@ FAILURE
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP %0d-code in URL's CWD part
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER%0d
+=======
+ <name>
+FTP %0d-code in URL's CWD part
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/226%0d
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

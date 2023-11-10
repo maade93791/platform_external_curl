@@ -33,6 +33,7 @@ pop3
 <features>
 crypto
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 POP3 APOP authentication
 </name>
@@ -48,6 +49,23 @@ pop3://%HOSTIP:%POP3PORT/%TESTNUMBER -u user:secret
 CAPA
 APOP user 7501b4cdc224d469940e65e7b5e4d6eb
 RETR %TESTNUMBER
+=======
+ <name>
+POP3 APOP authentication
+ </name>
+ <command>
+pop3://%HOSTIP:%POP3PORT/864 -u user:secret
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+CAPA
+APOP user 7501b4cdc224d469940e65e7b5e4d6eb
+RETR 864
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 </verify>

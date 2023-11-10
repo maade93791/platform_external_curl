@@ -46,6 +46,7 @@ http
 <name>
 HTTP GET -o fname without Content-Disposition (unmet time condition)
 </name>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <file name="%LOGDIR/outfile%TESTNUMBER">
 original contents
 </file>
@@ -67,6 +68,31 @@ If-Modified-Since: Sun, 12 Dec 1999 11:00:00 GMT
 </protocol>
 
 <file1 name="%LOGDIR/outfile%TESTNUMBER">
+=======
+<file name="log/outfile1424">
+original contents
+</file>
+<command option="no-output,no-include">
+http://%HOSTIP:%HTTPPORT/1424 -z "dec 12 11:00:00 1999 GMT" -o log/outfile1424
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<strip>
+^User-Agent:.*
+</strip>
+<protocol>
+GET /1424 HTTP/1.1
+Host: %HOSTIP:%HTTPPORT
+Accept: */*
+If-Modified-Since: Sun, 12 Dec 1999 11:00:00 GMT
+
+</protocol>
+
+<file1 name="log/outfile1424">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 original contents
 </file1>
 

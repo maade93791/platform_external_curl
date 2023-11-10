@@ -30,7 +30,11 @@ curl memory tracking operational
 #
 # Verify data after the test has been "shot"
 <verify>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <file name="%LOGDIR/memdump">
+=======
+<file name="log/memdump">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 MEM tool_paramhlp.c
 MEM tool_cfgable.c
 MEM tool_cfgable.c

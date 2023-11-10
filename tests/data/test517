@@ -17,6 +17,7 @@ none
 </server>
 # tool is what to use instead of 'curl'
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 
@@ -24,6 +25,15 @@ lib%TESTNUMBER
 curl_getdate() testing
 </name>
 <command>
+=======
+lib517
+</tool>
+
+ <name>
+curl_getdate() testing
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 nothing
 </command>
 </client>

@@ -17,11 +17,19 @@ REPLY CWD 314 bluah you f00l!
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP download, failed CWD
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/path/to/file/%TESTNUMBER
+=======
+ <name>
+FTP download, failed CWD
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/path/to/file/125
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

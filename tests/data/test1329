@@ -11,6 +11,7 @@ HTTP proxy
 <server>
 http
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 /-prefixed proxy name
 </name>
@@ -20,6 +21,14 @@ http://%HOSTIP:%HTTPPORT/we/want/that/page/%TESTNUMBER -x "/server"
 <features>
 proxy
 </features>
+=======
+ <name>
+/-prefixed proxy name
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT/we/want/that/page/1329 -x "/server"
+</command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 
 #

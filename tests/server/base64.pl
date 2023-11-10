@@ -1,4 +1,5 @@
 #!/usr/bin/env perl
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -22,6 +23,8 @@
 # SPDX-License-Identifier: curl
 #
 ###########################################################################
+=======
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 use MIME::Base64 qw(encode_base64);
 

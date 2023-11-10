@@ -13,6 +13,7 @@ symbols-in-versions
 none
 </server>
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Verify that symbols-in-versions and headers are in sync
 </name>
@@ -27,4 +28,15 @@ Verify that symbols-in-versions and headers are in sync
 OK
 </stdout>
 </verify>
+=======
+ <name>
+Verify that symbols-in-versions and headers are in sync
+ </name>
+
+<command type="perl">
+%SRCDIR/symbol-scan.pl %SRCDIR/.. ../include/curl
+</command>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

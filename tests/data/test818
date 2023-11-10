@@ -25,10 +25,17 @@ CUSTOMREQUEST
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP NOOP (CUSTOMREQUEST)
 </name>
 <command>
+=======
+ <name>
+IMAP NOOP (CUSTOMREQUEST)
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 imap://%HOSTIP:%IMAPPORT -X NOOP -u user:secret
 </command>
 </client>

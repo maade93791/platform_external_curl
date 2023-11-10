@@ -12,6 +12,7 @@ FILE
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 "upload" with file://
 </name>
@@ -30,6 +31,26 @@ write
 # Verify data after the test has been "shot"
 <verify>
 <file name="%LOGDIR/result%TESTNUMBER.txt">
+=======
+ <name>
+"upload" with file://
+ </name>
+<command option="no-include">
+file://localhost/%PWD/log/result204.txt -T log/upload204.txt
+</command>
+<file name="log/upload204.txt">
+data
+in
+file
+to
+write
+</file>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<file name="log/result204.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 data
 in
 file

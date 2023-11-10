@@ -13,11 +13,19 @@ FAILURE
 <server>
 none
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Pass in negative number to --max-time
 </name>
 <command>
 http://%HOSTIP:%NOLISTENPORT/%TESTNUMBER --max-time -4
+=======
+ <name>
+Pass in negative number to --max-time
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT/1410 --max-time -4
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -31,5 +32,18 @@ function(count_true output_count_var)
       math(EXPR lst_len "${lst_len} + 1")
     endif()
   endforeach()
+=======
+# File containing various utilities
+
+# Returns a list of arguments that evaluate to true
+function(count_true output_count_var)
+  set(lst)
+  foreach(option_var IN LISTS ARGN)
+    if(${option_var})
+      list(APPEND lst ${option_var})
+    endif()
+  endforeach()
+  list(LENGTH lst lst_len)
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
   set(${output_count_var} ${lst_len} PARENT_SCOPE)
 endfunction()

@@ -30,6 +30,7 @@ returned
 <server>
 tftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TFTP retrieve with mode=netascii
 </name>
@@ -50,6 +51,26 @@ mode = netascii
 tsize = 0
 blksize = 512
 filename = /%TESTNUMBER
+=======
+ <name>
+TFTP retrieve with mode=netascii
+ </name>
+ <command>
+"tftp://%HOSTIP:%TFTPPORT//1094;mode=netascii"
+</command>
+</client>
+
+#
+# Verify pseudo protocol after the test has been "shot"
+<verify>
+<protocol>
+opcode: 1
+mode: netascii
+tsize: 0
+blksize: 512
+timeout: 6
+filename: /1094
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 </verify>
 </testcase>

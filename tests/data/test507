@@ -21,7 +21,11 @@ http
 multi interface get with non-existing host name
 </name>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
+=======
+lib507
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </tool>
 <command>
 http://non-existing-host.haxx.se/

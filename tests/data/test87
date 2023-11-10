@@ -36,6 +36,7 @@ http
 <features>
 http
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 urlglob with out of range -o #[num] usage
 </name>
@@ -51,6 +52,23 @@ urlglob with out of range -o #[num] usage
 #
 <verify>
 <file name="%LOGDIR/dumpit%TESTNUMBER-#2.dump">
+=======
+ <name>
+urlglob with out of range -o #[num] usage
+ </name>
+ <command option="no-output">
+"http://%HOSTIP:%HTTPPORT/[870001-870002]" -o "log/dumpit87-#2.dump"
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot". Note that the command line
+# will write both responses into the same file name so only the second
+# survives
+#
+<verify>
+<file name="log/dumpit87-#2.dump">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 HTTP/1.1 200 OK
 Funny-head: yesyes
 Content-Length: 16

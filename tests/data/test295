@@ -23,11 +23,19 @@ REPLY PWD 530 No ACCT, go away
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP ACCT request without --ftp-account
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER/
+=======
+ <name>
+FTP ACCT request without --ftp-account
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/295/
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

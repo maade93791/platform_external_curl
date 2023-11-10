@@ -27,7 +27,11 @@ http://ur%20[0-60000000000000000000
 
 # Verify data after the test has been "shot"
 <verify>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 # curl: (3) [globbing] bad range in column
+=======
+# curl: (3) [globbing] bad range in column 
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <errorcode>
 3
 </errorcode>

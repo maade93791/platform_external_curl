@@ -34,6 +34,7 @@ body
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP external authentication with initial response without credentials
 </name>
@@ -49,6 +50,23 @@ IMAP external authentication with initial response without credentials
 A001 CAPABILITY
 A002 AUTHENTICATE EXTERNAL =
 A003 SELECT %TESTNUMBER
+=======
+ <name>
+IMAP external authentication with initial response without credentials
+ </name>
+ <command>
+'imap://;AUTH=EXTERNAL@%HOSTIP:%IMAPPORT/840/;MAILINDEX=1'
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+A001 CAPABILITY
+A002 AUTHENTICATE EXTERNAL =
+A003 SELECT 840
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 A004 FETCH 1 BODY[]
 A005 LOGOUT
 </protocol>

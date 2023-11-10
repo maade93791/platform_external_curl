@@ -3,6 +3,7 @@
 <keywords>
 HTTP
 HTTP GET
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 CURLINFO_FILETIME
 </keywords>
 </info>
@@ -40,6 +41,44 @@ http://%HOSTIP:%HTTPPORT/%TESTNUMBER
 <verify>
 <protocol>
 GET /%TESTNUMBER HTTP/1.1
+=======
+</keywords>
+</info>
+
+#
+# Server-side
+<reply>
+<data nocheck="yes">
+HTTP/1.0 200 OK swsclose
+Last-Modified: Thu, 01 Jan 1970 00:00:30 GMT
+Content-Length: 0
+
+</data>
+</reply>
+
+# Client-side
+<client>
+<server>
+http
+</server>
+# tool is what to use instead of 'curl'
+<tool>
+lib1534
+</tool>
+<name>
+CURLINFO_FILETIME init and reset
+</name>
+<command>
+http://%HOSTIP:%HTTPPORT/1534
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+GET /1534 HTTP/1.1
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 Host: %HOSTIP:%HTTPPORT
 Accept: */*
 

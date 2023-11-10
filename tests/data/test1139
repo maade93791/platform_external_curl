@@ -15,6 +15,7 @@ documentation
 none
 </server>
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Verify that all libcurl options have man pages
 </name>
@@ -29,5 +30,15 @@ Verify that all libcurl options have man pages
 0
 </stderr>
 </verify>
+=======
+ <name>
+Verify that all libcurl options have man pages
+ </name>
+
+<command type="perl">
+%SRCDIR/manpage-scan.pl %SRCDIR/.. %PWD/..
+</command>
+</client>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 </testcase>

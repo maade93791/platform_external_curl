@@ -19,6 +19,7 @@ none
 <features>
 unix-sockets
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 file name argument looks like a flag
 </name>
@@ -29,6 +30,18 @@ file name argument looks like a flag
 
 <verify>
 <file name="%LOGDIR/moo%TESTNUMBER" mode="text">
+=======
+ <name>
+file name argument looks like a flag
+ </name>
+ <command>
+--stderr log/moo1268 --unix-socket -k hej://moo
+</command>
+</client>
+
+<verify>
+<file name="log/moo1268" mode="text">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 Warning: The file name argument '-k' looks like a flag.
 curl: (1) Protocol "hej" not supported or disabled in libcurl
 </file>

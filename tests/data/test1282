@@ -21,11 +21,19 @@ ftp
 <features>
 GSS-API
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP with 633 response before gss initialized
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER
+=======
+ <name>
+FTP with 633 response before gss initialized
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/1282
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 
 </client>

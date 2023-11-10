@@ -13,11 +13,19 @@ FAILURE
 <server>
 none
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Pass in string to -C
 </name>
 <command>
 http://%HOSTIP:%NOLISTENPORT/%TESTNUMBER -C wrong
+=======
+ <name>
+Pass in string to -C
+ </name>
+ <command>
+http://%HOSTIP:%HTTPPORT/1409 -C wrong
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

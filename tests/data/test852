@@ -22,6 +22,7 @@ REPLY LIST -ERR no such message
 <server>
 pop3
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 POP3 LIST invalid message
 </name>
@@ -41,6 +42,27 @@ CAPA
 USER user
 PASS secret
 LIST %TESTNUMBER
+=======
+ <name>
+POP3 LIST invalid message
+ </name>
+ <command>
+pop3://%HOSTIP:%POP3PORT/852 -l -u user:secret
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<errorcode>
+56
+</errorcode>
+<protocol>
+CAPA
+USER user
+PASS secret
+LIST 852
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 QUIT
 </protocol>
 </verify>

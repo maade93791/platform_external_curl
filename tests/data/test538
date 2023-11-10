@@ -23,11 +23,19 @@ ftp
 <tool>
 lib504
 </tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP multi-interface download, failed login: PASS not valid
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER
+=======
+ <name>
+FTP multi-interface download, failed login: PASS not valid
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/538
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

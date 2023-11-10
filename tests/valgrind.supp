@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
    zstd_decompression-1.3.3-on-Ubuntu-18.04_with_hyper
    Memcheck:Cond
    fun:ZSTD_decompressStream
@@ -40,6 +41,8 @@
 }
 
 {
+=======
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
    libidn-idna_to_ascii-error
    Memcheck:Addr4
    fun:idna_to_ascii_4z

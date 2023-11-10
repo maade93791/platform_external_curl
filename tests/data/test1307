@@ -15,10 +15,22 @@ none
 </server>
 <features>
 unittest
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 ftp
 </features>
 <name>
 internal Curl_fnmatch() testing
 </name>
 </client>
+=======
+</features>
+ <name>
+internal Curl_fnmatch() testing
+ </name>
+<tool>
+unit1307
+</tool>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

@@ -35,6 +35,7 @@ ipv6
 <server>
 ftp-ipv6
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP-IPv6 dir list, EPRT with specified IP
 </name>
@@ -44,6 +45,17 @@ FTP-IPv6 dir list, EPRT with specified IP
 # --interface doesn't accept an address surrounded by [] so %CLIENT6IP is out
 <precheck>
 perl -e "print 'Test requires default test client host address' if ( '%CLIENT6IP' ne '[::1]' );"
+=======
+ <name>
+FTP-IPv6 dir list, EPRT with specified IP
+ </name>
+ <command>
+-g "ftp://%HOST6IP:%FTP6PORT/" -P ::1
+</command>
+# --interface doesn't accept an address surrounded by [] so %CLIENT6IP is out
+<precheck>
+perl -e "print 'Test requires default test server host address' if ( '%CLIENT6IP' ne '[::1]' );"
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </precheck>
 </client>
 

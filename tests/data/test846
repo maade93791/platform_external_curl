@@ -29,6 +29,7 @@ body
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP PREAUTH response
 </name>
@@ -43,6 +44,22 @@ IMAP PREAUTH response
 <protocol>
 A001 CAPABILITY
 A002 SELECT %TESTNUMBER
+=======
+ <name>
+IMAP PREAUTH response
+ </name>
+ <command>
+'imap://%HOSTIP:%IMAPPORT/846/;MAILINDEX=1' -u notused:still-provided
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+A001 CAPABILITY
+A002 SELECT 846
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 A003 FETCH 1 BODY[]
 A004 LOGOUT
 </protocol>

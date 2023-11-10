@@ -6,6 +6,7 @@ extendedKeyUsage = serverAuth
 subjectKeyIdentifier = hash
 authorityKeyIdentifier = keyid
 basicConstraints = CA:false
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 authorityInfoAccess     = @issuer_info
 crlDistributionPoints   = @crl_info
 
@@ -19,6 +20,8 @@ caIssuers;URI.0         = http://test.curl.se/ca/EdelCurlRoot.cer
 [ crl_info ]
 URI.0                   = http://test.curl.se/ca/EdelCurlRoot.crl
 
+=======
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 [ req ]
 default_bits                    = 1024
 distinguished_name              = req_DN

@@ -20,6 +20,7 @@ REPLY PRET 550 unknown command
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP RETR PASV with PRET not supported
 </name>
@@ -36,6 +37,24 @@ USER anonymous
 PASS ftp@example.com
 PWD
 PRET RETR %TESTNUMBER
+=======
+ <name>
+FTP RETR PASV with PRET not supported
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/1108 --ftp-pret
+</command>
+
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+PWD
+PRET RETR 1108
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 # we expect that the server doesn't understand PRET
 <errorcode>

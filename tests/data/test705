@@ -19,6 +19,7 @@ FAILURE
 <server>
 http
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Attempt connect to non-listening SOCKS5 proxy
 </name>
@@ -28,6 +29,14 @@ Attempt connect to non-listening SOCKS5 proxy
 <features>
 proxy
 </features>
+=======
+ <name>
+Attempt connect to non-listening SOCKS5 proxy
+ </name>
+ <command>
+--socks5 %HOSTIP:60000 http://%HOSTIP:%HTTPPORT/705
+</command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 
 # Verify data after the test has been "shot"

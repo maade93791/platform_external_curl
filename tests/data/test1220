@@ -17,6 +17,7 @@ URL
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 file:// URLs with query string
 </name>
@@ -24,6 +25,15 @@ file:// URLs with query string
 file://localhost%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt?a_query=foobar#afragment
 </command>
 <file name="%LOGDIR/test%TESTNUMBER.txt">
+=======
+ <name>
+file:// URLs with query string
+ </name>
+<command option="no-include">
+file://localhost/%PWD/log/test1220.txt?a_query=foobar#afragment
+</command>
+<file name="log/test1220.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 contents in a single file
 </file>
 </client>

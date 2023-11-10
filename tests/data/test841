@@ -29,6 +29,7 @@ body
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP custom request doesn't check continuation data
 </name>
@@ -44,6 +45,23 @@ IMAP custom request doesn't check continuation data
 A001 CAPABILITY
 A002 LOGIN user secret
 A003 SELECT %TESTNUMBER
+=======
+ <name>
+IMAP custom request doesn't check continuation data
+ </name>
+ <command>
+ imap://%HOSTIP:%IMAPPORT/841/ -u user:secret -X 'FETCH 123 BODY[1]'
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+A001 CAPABILITY
+A002 LOGIN user secret
+A003 SELECT 841
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 A004 FETCH 123 BODY[1]
 A005 LOGOUT
 </protocol>

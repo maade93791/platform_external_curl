@@ -12,6 +12,7 @@ FAILURE
 <reply>
 <data>
 </data>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 # 1 is socks5 failure
 <servercmd>
 response 1
@@ -39,6 +40,30 @@ Attempt connect to non-listening HTTP server via SOCKS5 proxy
 <verify>
 <errorcode>
 97
+=======
+</reply>
+
+# Client-side
+<client>
+<server>
+socks5
+</server>
+<features>
+http
+</features>
+ <name>
+Attempt connect to non-listening HTTP server via SOCKS5 proxy
+ </name>
+ <command>
+--socks5 %HOSTIP:%SOCKSPORT http://%HOSTIP:60000
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<errorcode>
+7
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </errorcode>
 </verify>
 </testcase>

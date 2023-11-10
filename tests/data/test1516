@@ -45,7 +45,11 @@ lib1515
 caching of manual libcurl DNS entries after dead connection
 </name>
 <command>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 /path/%TESTNUMBER %HOSTIP %HTTPPORT
+=======
+/path/1516 %HOSTIP %HTTPPORT
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

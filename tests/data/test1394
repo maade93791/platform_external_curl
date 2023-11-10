@@ -14,6 +14,7 @@ none
 <features>
 unittest
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 unit test for parse_cert_parameter()
 </name>
@@ -23,4 +24,19 @@ unit test for parse_cert_parameter()
 <stdout mode="text">
 </stdout>
 </verify>
+=======
+ <name>
+unit test for parse_cert_parameter()
+ </name>
+<tool>
+unit1394
+</tool>
+</client>
+
+<verify>
+<stdout mode="text">
+</stdout>
+</verify>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

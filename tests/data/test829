@@ -11,11 +11,19 @@ CRLF-in-URL
 <server>
 imap
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 IMAP with URL-encoded CR LF in the URL
 </name>
 <command>
 imap://%HOSTIP:%IMAPPORT/%0d%0a/%TESTNUMBER
+=======
+ <name>
+IMAP with URL-encoded CR LF in the URL
+ </name>
+ <command>
+imap://%HOSTIP:%IMAPPORT/%0d%0a/829
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

@@ -13,9 +13,15 @@ memory-includes
 none
 </server>
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Verify memory #include files in libcurl's C source files
 </name>
+=======
+ <name>
+Verify memory #include files in libcurl's C source files
+ </name>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 <command type="perl">
 %SRCDIR/mem-include-scan.pl %SRCDIR/../lib

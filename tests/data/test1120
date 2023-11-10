@@ -5,6 +5,7 @@ FTP
 PORT
 RETR
 421
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 timeout
 FAILURE
 </keywords>
@@ -26,6 +27,27 @@ FTP with 421 timeout response
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/a/path/%TESTNUMBER
+=======
+</keywords>
+</info>
+# Server-side
+<reply>
+<servercmd>
+REPLY CWD 421 Timeout!
+</servercmd>
+</reply>
+
+# Client-side
+<client>
+<server>
+ftp
+</server>
+ <name>
+FTP with 421 timeout response
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/a/path/1120
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

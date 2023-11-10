@@ -15,6 +15,7 @@ commonName_value              = Northern Nowhere Trust Anchor
 basicConstraints = critical,CA:true
 keyUsage        = critical,keyCertSign,cRLSign
 subjectKeyIdentifier = hash
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 authorityKeyIdentifier  = keyid:always
 authorityInfoAccess     = @issuer_info
 crlDistributionPoints   = @crl_info
@@ -28,3 +29,5 @@ caIssuers;URI.0         = http://test.curl.se/ca/EdelCurlRoot.cer
 
 [ crl_info ]
 URI.0                   = http://test.curl.se/ca/EdelCurlRoot.crl
+=======
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)

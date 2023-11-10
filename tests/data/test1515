@@ -43,6 +43,7 @@ hello
 http
 </server>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 <name>
@@ -50,6 +51,15 @@ caching of manual libcurl DNS entries after DNS cache timeout
 </name>
 <command>
 path/%TESTNUMBER %HOSTIP %HTTPPORT
+=======
+lib1515
+</tool>
+<name>
+caching of manual libcurl DNS entries after DNS cache timeout
+</name>
+<command>
+path/1515 %HOSTIP %HTTPPORT
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

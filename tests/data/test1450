@@ -19,10 +19,17 @@ dict
 <features>
 dict
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Basic DICT lookup
 </name>
 <command>
+=======
+ <name>
+Basic DICT lookup
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 dict://%HOSTIP:%DICTPORT/d:basic
 </command>
 </client>

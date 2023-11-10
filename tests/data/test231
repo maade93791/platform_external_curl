@@ -19,6 +19,7 @@ C01234567
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 file:// with resume
 </name>
@@ -26,6 +27,15 @@ file:// with resume
 file://localhost%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt -C 10
 </command>
 <file name="%LOGDIR/test%TESTNUMBER.txt">
+=======
+ <name>
+file:// with resume
+ </name>
+<command option="no-include">
+file://localhost/%PWD/log/test231.txt -C 10
+</command>
+<file name="log/test231.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 A01234567
 B01234567
 C01234567

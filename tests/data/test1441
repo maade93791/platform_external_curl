@@ -19,7 +19,11 @@ file
 Check --write-out with trailing %
 </name>
 <command>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 file://localhost/%PWD/%LOGDIR/non-existent-file.txt --write-out '%'
+=======
+file://localhost/%PWD/log/non-existent-file.txt --write-out '%'
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

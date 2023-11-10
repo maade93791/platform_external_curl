@@ -34,6 +34,7 @@ lib567
 Funny RTSP version in response
 </name>
 <command>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 rtsp://%HOSTIP:%RTSPPORT/%TESTNUMBER
 </command>
 </client>
@@ -41,6 +42,15 @@ rtsp://%HOSTIP:%RTSPPORT/%TESTNUMBER
 <verify>
 <protocol>
 OPTIONS rtsp://%HOSTIP:%RTSPPORT/%TESTNUMBER RTSP/1.0
+=======
+rtsp://%HOSTIP:%RTSPPORT/577
+</command>
+</client>
+
+<verify>
+<protocol>
+OPTIONS rtsp://%HOSTIP:%RTSPPORT/577 RTSP/1.0
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 CSeq: 1
 User-Agent: test567
 Test-Number: 567

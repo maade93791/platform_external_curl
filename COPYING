@@ -1,6 +1,10 @@
 COPYRIGHT AND PERMISSION NOTICE
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 Copyright (c) 1996 - 2023, Daniel Stenberg, <daniel@haxx.se>, and many
+=======
+Copyright (c) 1996 - 2018, Daniel Stenberg, <daniel@haxx.se>, and many
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 contributors, see the THANKS file.
 
 All rights reserved.

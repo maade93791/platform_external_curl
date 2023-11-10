@@ -4,6 +4,7 @@
 POP3
 Clear Text
 LIST
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 SLOWDOWN
 </keywords>
 </info>
@@ -35,6 +36,38 @@ pop3
 POP3 LIST messages from *SLOW* server
 </name>
 <command>
+=======
+</keywords>
+</info>
+
+#
+# Server-side
+<reply>
+# We use SLOWDOWN to really exercise the end-of-body parsing over multiple
+# packets
+<servercmd>
+SLOWDOWN
+</servercmd>
+# When doing LIST, we get the default list output hard-coded in the test
+# POP3 server
+<datacheck>
+1 100
+2 4294967400
+3 200
+</datacheck>
+</reply>
+
+#
+# Client-side
+<client>
+<server>
+pop3
+</server>
+ <name>
+POP3 LIST messages from *SLOW* server
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 pop3://%HOSTIP:%POP3PORT/ -u user:secret
 </command>
 </client>

@@ -24,6 +24,7 @@ none
 <features>
 file
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 file:// with (unsupported) proxy, authentication and range
 </name>
@@ -34,6 +35,18 @@ all_proxy=http://fake:user@%HOSTIP:%NOLISTENPORT/
 file://localhost%FILE_PWD/%LOGDIR/test%TESTNUMBER.txt
 </command>
 <file name="%LOGDIR/test%TESTNUMBER.txt">
+=======
+ <name>
+file:// with (unsupported) proxy, authentication and range
+ </name>
+<setenv>
+all_proxy=http://fake:user@%HOSTIP:%HTTPPORT/
+</setenv>
+<command option="no-include">
+file://localhost/%PWD/log/test288.txt
+</command>
+<file name="log/test288.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 foo
    bar
 bar

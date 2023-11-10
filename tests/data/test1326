@@ -25,6 +25,7 @@ http
 <features>
 telnet
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TELNET to HTTP server
 </name>
@@ -42,6 +43,25 @@ telnet://%HOSTIP:%HTTPPORT --upload-file -
 <verify>
 <protocol>
 GET /we/want/%TESTNUMBER HTTP/1.0
+=======
+ <name>
+TELNET to HTTP server
+ </name>
+<stdin>
+GET /we/want/1326 HTTP/1.0
+
+</stdin>
+ <command>
+telnet://%HOSTIP:%HTTPPORT --upload-file -
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+GET /we/want/1326 HTTP/1.0
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 </protocol>
 </verify>

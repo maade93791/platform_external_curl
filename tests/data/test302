@@ -24,6 +24,7 @@ And you should ignore this data.
 <client>
 <features>
 SSL
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 proxy
 </features>
 <server>
@@ -43,6 +44,29 @@ HTTPS GET over HTTP proxy fails
 <errorcode>
 56
 </errorcode>
+=======
+</features>
+<server>
+https
+</server>
+ <name>
+HTTPS GET over HTTP proxy fails
+ </name>
+ <command>
+-k -U fake:user -x %HOSTIP:%HTTPPORT https://bad.fakeurl-to.test:302/slash/302
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<errorcode>
+56
+</errorcode>
+<strip>
+^User-Agent:.*
+</strip>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <data>
 </data>
 </verify>

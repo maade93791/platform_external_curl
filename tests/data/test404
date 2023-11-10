@@ -15,10 +15,17 @@ SSL
 <server>
 ftps
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTPS with invalid cacert
 </name>
 <command>
+=======
+ <name>
+FTPS with invalid cacert
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 --ftp-ssl-control --cacert moooo ftps://%HOSTIP:%FTPSPORT/
 </command>
 </client>

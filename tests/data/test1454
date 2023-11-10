@@ -19,9 +19,15 @@
 <server>
 http
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 --connect-to with IPv6 address w/o IPv6 support!
 </name>
+=======
+ <name>
+--connect-to with IPv6 address w/o IPv6 support!
+ </name>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 <command>
 --connect-to localhost:80:[::1]:80 localhost
 </command>

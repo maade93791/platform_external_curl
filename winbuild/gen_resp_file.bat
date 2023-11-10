@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 @echo off
 rem ***************************************************************************
 rem *                                  _   _ ____  _
@@ -31,4 +32,13 @@ echo %MACRO_NAME% = \> %OUTFILE%
 for %%i in (%*) do echo		%DIROBJ%/%%i \>> %OUTFILE%
 echo. >> %OUTFILE%
 
+=======
+@echo OFF
+@if exist %OUTFILE% (
+    del %OUTFILE%
+)
+@echo %MACRO_NAME% = \> %OUTFILE%
+@for %%i in (%*) do @echo		%DIROBJ%/%%i \>>  %OUTFILE%
+@echo. >>  %OUTFILE%
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 :END

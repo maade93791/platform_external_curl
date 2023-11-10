@@ -32,10 +32,17 @@ dr-xr-xr-x   5 0        1            512 Oct  1  1997 usr
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP home dir list singlecwd
 </name>
 <command>
+=======
+ <name>
+FTP home dir list singlecwd
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 ftp://%HOSTIP:%FTPPORT/ --ftp-method singlecwd
 </command>
 </client>

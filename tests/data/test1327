@@ -20,6 +20,7 @@ http
 <features>
 telnet
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 TELNET check of upload with stdout redirected
 </name>
@@ -41,6 +42,29 @@ telnet://%HOSTIP:%HTTPPORT -T %LOGDIR/%TESTNUMBER.txt
 <verify>
 <protocol>
 GET /we/want/%TESTNUMBER HTTP/1.0
+=======
+ <name>
+TELNET check of upload with stdout redirected
+ </name>
+<stdin>
+GET /ignore/for/1327 HTTP/1.0
+
+</stdin>
+<file name="log/1327.txt">
+GET /we/want/1327 HTTP/1.0
+
+</file>
+ <command option="no-output">
+telnet://%HOSTIP:%HTTPPORT -T log/1327.txt
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+GET /we/want/1327 HTTP/1.0
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 
 </protocol>
 </verify>

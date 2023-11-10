@@ -17,11 +17,19 @@ REPLY PASS 314 bluah you f00l!
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP download, failed login: PASS not valid
 </name>
 <command>
 ftp://%HOSTIP:%FTPPORT/%TESTNUMBER
+=======
+ <name>
+FTP download, failed login: PASS not valid
+ </name>
+ <command>
+ftp://%HOSTIP:%FTPPORT/114
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 

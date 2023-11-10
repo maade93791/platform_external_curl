@@ -37,10 +37,17 @@ ipv6
 <server>
 ftp-ipv6
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP IPv6 dir list PASV and --disable-epsv
 </name>
 <command>
+=======
+ <name>
+FTP IPv6 dir list PASV and --disable-epsv
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 -g "ftp://%HOST6IP:%FTP6PORT/" --disable-epsv
 </command>
 </client>

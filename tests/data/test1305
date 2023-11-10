@@ -16,6 +16,7 @@ none
 <features>
 unittest
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 internal hash create/destroy testing
 </name>
@@ -23,4 +24,17 @@ internal hash create/destroy testing
 %TESTNUMBER
 </command>
 </client>
+=======
+ <name>
+internal hash create/destroy testing
+ </name>
+<tool>
+unit1305
+</tool>
+<command>
+1305
+</command>
+</client>
+
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </testcase>

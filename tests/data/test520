@@ -26,10 +26,17 @@ ftp
 lib520
 </tool>
 
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP RETR with FILETIME
 </name>
 <command>
+=======
+ <name>
+FTP RETR with FILETIME
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 ftp://%HOSTIP:%FTPPORT/520
 </command>
 </client>

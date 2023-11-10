@@ -14,7 +14,15 @@ none
 unittest
 </features>
 <name>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 urlapi port number parsing
 </name>
+=======
+urlapi
+</name>
+<tool>
+unit1653
+</tool>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 </testcase>

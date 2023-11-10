@@ -28,6 +28,7 @@ ftp
 FTP download, file without Content-Disposition inside, using -O
 </name>
 <setenv>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 CURL_TESTDIR=%LOGDIR
 </setenv>
 <command option="no-output,no-include">
@@ -55,6 +56,35 @@ mooo
 </file1>
 
 <file2 name="%LOGDIR/stdout%TESTNUMBER">
+=======
+CURL_TESTDIR=%PWD/log
+</setenv>
+<command option="no-output,no-include">
+ftp://%HOSTIP:%FTPPORT/path/file1348 -O
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+USER anonymous
+PASS ftp@example.com
+PWD
+CWD path
+EPSV
+TYPE I
+SIZE file1348
+RETR file1348
+QUIT
+</protocol>
+
+<file1 name="log/file1348">
+fooo
+mooo
+</file1>
+
+<file2 name="log/stdout1348">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </file2>
 
 </verify>

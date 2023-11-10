@@ -31,10 +31,13 @@ FTP wildcard with crazy pattern
 <command>
 "ftp://%HOSTIP:%FTPPORT/fully_simulated/DOS/[*\\s-'tl"
 </command>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <setenv>
 # Needed for MSYS2 to not convert backslash to forward slash
 MSYS2_ARG_CONV_EXCL=ftp://
 </setenv>
+=======
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </client>
 <verify>
 <protocol>

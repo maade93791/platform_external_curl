@@ -20,6 +20,7 @@ moo
 <server>
 file
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 basic file:// file with "127.0.0.1" hostname
 </name>
@@ -27,6 +28,15 @@ basic file:// file with "127.0.0.1" hostname
 file://127.0.0.1%FILE_PWD/%LOGDIR/test2070.txt
 </command>
 <file name="%LOGDIR/test2070.txt">
+=======
+ <name>
+basic file:// file with "127.0.0.1" hostname
+ </name>
+<command option="no-include">
+file://127.0.0.1/%PWD/log/test2070.txt
+</command>
+<file name="log/test2070.txt">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 foo
    bar
 bar

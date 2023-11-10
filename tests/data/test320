@@ -46,6 +46,7 @@ httptls+srp
 <features>
 TLS-SRP
 </features>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 simple TLS-SRP HTTPS GET, check user in response
 </name>
@@ -59,6 +60,21 @@ simple TLS-SRP HTTPS GET, check user in response
 <protocol>
 </protocol>
 <file name="%LOGDIR/curl%TESTNUMBER.out">
+=======
+ <name>
+simple TLS-SRP HTTPS GET, check user in response
+ </name>
+<command>
+--insecure --tlsauthtype SRP --tlsuser jsmith --tlspassword abc -A curl-test-suite https://%HOSTIP:%HTTPTLSPORT
+</command>
+</client>
+
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+</protocol>
+<file name="log/curl320.out">
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 HTTP/1.0 200 OK
 Content-type: text/html
 

@@ -12,6 +12,7 @@ curl_easy_setopt
 none
 </server>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 
@@ -19,6 +20,15 @@ lib%TESTNUMBER
 Test all curl_easy_setopt and curl_easy_getinfo options
 </name>
 <command>
+=======
+lib1521
+</tool>
+
+ <name>
+Test all curl_easy_setopt and curl_easy_getinfo options
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 unused
 </command>
 </client>

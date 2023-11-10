@@ -1,4 +1,5 @@
 #!/bin/sh
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 #***************************************************************************
 #                                  _   _ ____  _
 #  Project                     ___| | | |  _ \| |
@@ -97,3 +98,8 @@ then    CMD="CRTCMD CMD(${TARGETLIB}/${CURLCMD}) PGM(${TARGETLIB}/${CURLCLI})"
         CMD="${CMD} SRCSTMF('${SCRIPTDIR}/curl.cmd')"
         CLcommand "${CMD}"
 fi
+=======
+#
+#
+#       Not implemented yet on OS/400.
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)

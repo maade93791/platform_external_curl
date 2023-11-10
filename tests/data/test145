@@ -20,10 +20,17 @@ REPLY NLST 550 Have a taste on this!
 <server>
 ftp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 FTP NLST dir list with weird reply code, using PORT
 </name>
 <command>
+=======
+ <name>
+FTP NLST dir list with weird reply code, using PORT
+ </name>
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 ftp://%HOSTIP:%FTPPORT/ -P - -l
 </command>
 </client>

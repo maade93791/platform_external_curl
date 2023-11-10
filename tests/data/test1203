@@ -25,6 +25,7 @@ ipv6
 <server>
 gopher-ipv6
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 Gopher IPv6 index
 </name>
@@ -38,6 +39,21 @@ Gopher IPv6 index
 <verify>
 <protocol>
 /moo/%TESTNUMBER
+=======
+ <name>
+Gopher IPv6 index
+ </name>
+ <command>
+-g gopher://%HOST6IP:%GOPHER6PORT/1/moo/1203
+</command>
+</client>
+
+#
+# Verify data after the test has been "shot"
+<verify>
+<protocol>
+/moo/1203
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </protocol>
 </verify>
 </testcase>

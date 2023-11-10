@@ -18,6 +18,7 @@ UPLOAD
 ftp
 </server>
 <tool>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 lib%TESTNUMBER
 </tool>
 <name>
@@ -25,6 +26,15 @@ FTP upload with target URL ending with slash
 </name>
 # first URL then proxy
 <command>
+=======
+lib524
+</tool>
+ <name>
+FTP upload with target URL ending with slash
+ </name>
+# first URL then proxy
+ <command>
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 ftp://%HOSTIP:%FTPPORT/path/to/
 </command>
 </client>

@@ -11,11 +11,19 @@ CRLF-in-URL
 <server>
 smtp
 </server>
+<<<<<<< HEAD   (9fb6cc tidy-up: use `OPENSSL_VERSION_NUMBER`)
 <name>
 SMTP with URL-encoded CR LF in the URL
 </name>
 <command>
 smtp://%HOSTIP:%SMTPPORT/%0d%0a/%TESTNUMBER
+=======
+ <name>
+SMTP with URL-encoded CR LF in the URL
+ </name>
+ <command>
+smtp://%HOSTIP:%SMTPPORT/%0d%0a/931
+>>>>>>> BRANCH (1da4b0 Merge "Remove auto generated file." into emu-master-dev)
 </command>
 </client>
 
