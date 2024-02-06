@@ -16,6 +16,24 @@
       "message": "And `m ndk` if you want to be sure the sysroot is up to date",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f225673b_a5bbc321",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-06T23:24:43Z",
+      "side": 1,
+      "message": "is that not automatically a dependency of everything? (i was rather pleased with `mm` in this directory as an easy way to say \"everything we could possibly need for curl\" :-) )",
+      "parentUuid": "02567322_b8becee5",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
