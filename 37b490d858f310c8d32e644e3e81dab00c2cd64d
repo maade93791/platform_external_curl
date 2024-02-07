@@ -88,6 +88,24 @@
       "parentUuid": "2c87bc7c_359ac127",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b98f91a_f688f5c5",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-07T23:19:43Z",
+      "side": 1,
+      "message": "yeah, \"it worked for me on the target used by this script, which isn\u0027t a target i myself use\" is true, but i have no idea _why_, nor whether that\u0027s likely to be fragile or there\u0027s just a solid \"if you\u0027re c/c++, we sort out the ndk sysroot anyway\".",
+      "parentUuid": "7368397e_524d5a7a",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
