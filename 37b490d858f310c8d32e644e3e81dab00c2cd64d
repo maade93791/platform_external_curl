@@ -70,6 +70,24 @@
       "parentUuid": "64190476_fd9fefd6",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7368397e_524d5a7a",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-02-07T23:12:34Z",
+      "side": 1,
+      "message": "It wouldn\u0027t necessarily be anything broken. That\u0027s how mm is defined. If nothing in this directory (that\u0027s defined by an Android.mk or Android.bp) depends on the NDK sysroot, the NDK sysroot won\u0027t build. If you\u0027ve got a dependency anywhere in the build definition, `mm` will build it. I just don\u0027t know if you have that or not.",
+      "parentUuid": "2c87bc7c_359ac127",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
