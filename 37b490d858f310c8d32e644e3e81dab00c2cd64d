@@ -52,6 +52,24 @@
       "parentUuid": "f225673b_a5bbc321",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c87bc7c_359ac127",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-07T21:56:24Z",
+      "side": 1,
+      "message": "you know me --- if this breaks for lack of a sysroot, my first port of call is going to ccross to ask why the build system is broken :-) and if there actually is a good excuse, that\u0027ll give me the code comment to explain why i\u0027m singling out the sysroot.\n\n(i may be misunderstanding what you mean by \"up to date\" though --- i just need _a_ sysroot. my existing \"the \"34\" here is arbitrary\" command is quite literal, and i\u0027d be surprised if we could just use 21. so if you\u0027re saying \"you won\u0027t have ToT stuff in the sysroot without this\", that\u0027s somewhere between \"fine by me\" and \"that\u0027s probably for the best\" :-) )\n\ni\u0027m assuming ccross would have said something already if this wasn\u0027t expected to work, so \"ack\"ing and merging to unblock sadafebrahimi, and at least i\u0027ll have a good motivating comment if (a) ccross responds later or (b) this breaks later...",
+      "parentUuid": "64190476_fd9fefd6",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
