@@ -106,6 +106,24 @@
       "parentUuid": "7368397e_524d5a7a",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2679289_be438d89",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-02-07T23:53:02Z",
+      "side": 1,
+      "message": "\u003e or there\u0027s just a solid \"if you\u0027re c/c++, we sort out the ndk sysroot anyway\".\n\nIt definitely isn\u0027t that, it\u0027s just really uncommon to have a build where the NDK sysroot isn\u0027t a dependency. All it takes is one thing with `sdk_version` set.",
+      "parentUuid": "2b98f91a_f688f5c5",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
