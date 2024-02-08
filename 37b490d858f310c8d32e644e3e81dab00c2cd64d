@@ -165,6 +165,24 @@
       "parentUuid": "f2679289_be438d89",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "767108a5_fc18d26d",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-02-08T00:05:48Z",
+      "side": 1,
+      "message": "Fine with me 👍\n\nIf you do want a \"real\" NDK (which, once libc++ is finished being cleaned up, isn\u0027t all that different from what you\u0027ve got in the OS, it\u0027s just ToT tools and the components haven\u0027t been arranged the same way), you\u0027d have to do this outside the platform tree. It\u0027s probably not worth it? I\u0027m not sure which problems you\u0027d be avoiding by doing it that way.",
+      "parentUuid": "3d2eba28_9c50609f",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
