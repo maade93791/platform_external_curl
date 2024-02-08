@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "506167db_b5f95661",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-08T00:00:25Z",
+      "side": 1,
+      "message": "oh, sadafebrahimi: we forgot to update this. given that this script _requires_ a specific lunch though (and now sources build/envsetup.sh _and_ calls make!), maybe we should remove this and just explicitly set the right lunch for the script that follows?",
+      "range": {
+        "startLine": 8,
+        "startChar": 13,
+        "endLine": 8,
+        "endChar": 31
+      },
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "02567322_b8becee5",
         "filename": "androidconfigure",
         "patchSetId": 1
@@ -122,6 +145,24 @@
       "side": 1,
       "message": "\u003e or there\u0027s just a solid \"if you\u0027re c/c++, we sort out the ndk sysroot anyway\".\n\nIt definitely isn\u0027t that, it\u0027s just really uncommon to have a build where the NDK sysroot isn\u0027t a dependency. All it takes is one thing with `sdk_version` set.",
       "parentUuid": "2b98f91a_f688f5c5",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d2eba28_9c50609f",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-08T00:00:25Z",
+      "side": 1,
+      "message": "ah, so we\u0027re getting this courtesy of boringssl and zlib then. (and possibly others too, but those two are \"inherent\" dependencies here.)\n\nthat seems deep enough into \"never going to change\" territory that i think it would be _more_ confusing to add `ndk` here (unless we actually tried to list all the dependencies explicitly, which seems like a fool\u0027s errand).\n\nwhat i suspect we _really_ want is an _actual_ ndk [not just a sysroot] as a dependency for external-updater, and trickery to actually run configure multiple times https://developer.android.com/ndk/guides/other_build_systems#autoconf style. or if not, some other thing that builds the equivalent scripts, and then _that_ has the \"ndk\" dependency and external-updater has the dependency on that, and _this_ just gets reduced to \"here are the actual configure arguments\".\n\nmaybe it\u0027s worth doing that by hand in this project first though, as both a proof of concept, but also a thing worthwhile in its own right...",
+      "parentUuid": "f2679289_be438d89",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
