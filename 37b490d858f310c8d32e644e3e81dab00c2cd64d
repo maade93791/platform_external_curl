@@ -183,6 +183,24 @@
       "parentUuid": "3d2eba28_9c50609f",
       "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba681aef_7365e05c",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-02-08T00:13:49Z",
+      "side": 1,
+      "message": "(yeah, although it wasn\u0027t clear from my usual \"stream of consciousness while i\u0027m thinking\" style here, that was basically the conclusion i just came to in my previous comment --- other than the convenient \"armv7a-linux-androideabi34-clang\"-type shell scripts, we do actually have all the pieces we need. something i didn\u0027t know yesterday until you showed me what to point --sysroot at... my earlier attempts to cobble this together were _much_ worse!)",
+      "parentUuid": "767108a5_fc18d26d",
+      "revId": "37b490d858f310c8d32e644e3e81dab00c2cd64d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
