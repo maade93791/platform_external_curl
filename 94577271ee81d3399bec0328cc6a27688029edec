@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0bba79b_bcf8bf0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2024-02-20T18:59:21Z",
+      "side": 1,
+      "message": "@enh@google.com Can you take a look at lib/curl_config.h please?",
+      "revId": "94577271ee81d3399bec0328cc6a27688029edec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
