@@ -5,17 +5,14 @@ set -e
 if [[ "${TARGET_PRODUCT}" != "aosp_arm" ]]; then
   # Some of the include paths below assume that this is an arm 32bit configure
   # run.
-  echo "Run 'lunch aosp_arm-eng' and build the current version first." >&2
+  echo "Run 'lunch aosp_arm-trunk_staging-eng' and build the current version first." >&2
   exit 1
 fi
 
+m ndk
+
 T="${ANDROID_BUILD_TOP}"
 cd $(dirname "$0")
-
-# Build all the dependencies we'll need, so we can find them under
-# /system/lib in the out directory.
-source ${T}/build/envsetup.sh
-mm
 
 HOST="arm-linux-androideabi"
 CLANG_VERSION="$(exec ${T}/build/soong/scripts/get_clang_version.py)"
@@ -87,6 +84,10 @@ CONFIGURE_ARGS=(
   --with-ssl="${T}/external/boringssl"
   --with-zlib
   --with-ca-path="/system/etc/security/cacerts"
+  --with-random="/dev/urandom"
+
+  ac_cv_header_netinet_in6_h=no
+  ac_cv_func_SSL_set_quic_use_legacy_codepoint=no
 )
 
 # Show the commands on the terminal.
