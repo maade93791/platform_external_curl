@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c621d1fe_b8390762",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-15T11:37:49Z",
+      "side": 0,
+      "message": "you\u0027ll still need this for boringssl, no? (if you\u0027re building from an empty tree.)",
+      "revId": "7554645b4685203416bcc70b03a3e7f2aa7628bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3d9b6ba_fe57b9ac",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-15T11:37:49Z",
+      "side": 1,
+      "message": "what\u0027s the default for this? (that is: \"why do we need to configure this, when i\u0027d assume /dev/urandom was the default?\".)",
+      "revId": "f913976a61b4ce5974657a2a14289b7f0702b27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7988181c_dbf760ff",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-15T11:37:49Z",
+      "side": 1,
+      "message": "add a comment saying that -- while bionic has this -- the host libcs don\u0027t?",
+      "revId": "f913976a61b4ce5974657a2a14289b7f0702b27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5a4169c_086a8b63",
+        "filename": "androidconfigure",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-15T11:37:49Z",
+      "side": 1,
+      "message": "presumably this is something that\u0027s in openssl but not boringssl? probably worth a comment too.",
+      "revId": "f913976a61b4ce5974657a2a14289b7f0702b27c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
