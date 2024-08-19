@@ -33,6 +33,24 @@
       "message": "(given that upstream intends to treat boringssl and openssl the same, if this is actually necessary, this seems like something upstream might want to fix.)",
       "revId": "4d383ed0be391273510c26c76f2b0635d34b117f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "daf6337e_76a9f5ba",
+        "filename": "post_update.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1949106
+      },
+      "writtenOn": "2024-08-19T17:41:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e05fb62_194c9cc6",
+      "revId": "4d383ed0be391273510c26c76f2b0635d34b117f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
