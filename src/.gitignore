@@ -10,4 +10,9 @@ curl
 curl_config.h
 curl_config.h.in
 stamp-h2
+<<<<<<< HEAD   (6459c5 Merge "Upgrade curl to curl-8_9_1" into main am: 58d5c2ee13)
+=======
+tool_ca_embed.c
+tool_hugehelp.c
+>>>>>>> BRANCH (7eb8c0 RELEASE: synced)
 tool_version.h.dist
