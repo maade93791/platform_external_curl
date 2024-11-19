@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dff26415_27a4ed6b",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-19T21:19:43Z",
+      "side": 1,
+      "message": "(not in this change, but you can probably make future you\u0027s life a little easier by moving this into the config.h file --- i think the author assumed they\u0027d actually encode more detail here but i\u0027m unconvinced we even _want_ that. in general we\u0027ve tried to stay away from such things.)",
+      "revId": "2383b510a5218ff735d8cba45a5daa1f9a88e31b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
