@@ -16,6 +16,24 @@
       "message": "this seems wrong? bionic has \n```\nint gethostname(char* _Nonnull _buf, size_t __buf_size);\n```",
       "revId": "06ab941b919bb0c8684b3ad4843db2832f9c7733",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "423e466e_d30412e1",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-06T21:48:50Z",
+      "side": 1,
+      "message": "the point being that `size_t` is equivalent to `unsigned long`. that\u0027s the same as `unsigned int` for ILP32, but different for LP64.\n\nmaybe we need to update `local-configure.patch`? that seems massively out of date?",
+      "parentUuid": "c9934b70_16b5a7e7",
+      "revId": "06ab941b919bb0c8684b3ad4843db2832f9c7733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
