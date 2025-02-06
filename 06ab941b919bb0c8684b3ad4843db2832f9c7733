@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9934b70_16b5a7e7",
+        "filename": "lib/curl_config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-06T21:46:45Z",
+      "side": 1,
+      "message": "this seems wrong? bionic has \n```\nint gethostname(char* _Nonnull _buf, size_t __buf_size);\n```",
+      "revId": "06ab941b919bb0c8684b3ad4843db2832f9c7733",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
