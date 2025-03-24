@@ -11,13 +11,13 @@ third_party {
   }
   last_upgrade_date {
     year: 2025
-    month: 2
-    day: 6
+    month: 3
+    day: 24
   }
   homepage: "https://curl.haxx.se/"
   identifier {
     type: "Git"
     value: "https://github.com/curl/curl/"
-    version: "curl-8_12_0"
+    version: "curl-8_12_1"
   }
 }
