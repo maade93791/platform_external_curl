@@ -448,13 +448,19 @@ static CURLcode ossl_certchain(struct Curl_easy *data, SSL *ssl)
       break;
 
     num = X509_get_serialNumber(x);
-    if(num->type == V_ASN1_NEG_INTEGER)
-      BIO_puts(mem, "-");
-    for(j = 0; j < num->length; j++)
-      BIO_printf(mem, "%02x", num->data[j]);
-    result = push_certinfo(data, mem, "Serial Number", i);
-    if(result)
-      break;
+    if(num) {
+      if(ASN1_STRING_type(num) == V_ASN1_NEG_INTEGER)
+        BIO_puts(mem, "-");
+      {
+        const unsigned char *num_data = ASN1_STRING_get0_data(num);
+        int num_len = ASN1_STRING_length(num);
+        for(j = 0; j < num_len; j++)
+          BIO_printf(mem, "%02x", num_data[j]);
+      }
+      result = push_certinfo(data, mem, "Serial Number", i);
+      if(result)
+        break;
+    }
 
 #if defined(HAVE_X509_GET0_SIGNATURE) && defined(HAVE_X509_GET0_EXTENSIONS)
     {
@@ -649,8 +655,10 @@ static CURLcode ossl_certchain(struct Curl_easy *data, SSL *ssl)
     }
 
     if(!result && psig) {
-      for(j = 0; j < psig->length; j++)
-        BIO_printf(mem, "%02x:", psig->data[j]);
+      const unsigned char *psig_data = ASN1_STRING_get0_data(psig);
+      int psig_len = ASN1_STRING_length(psig);
+      for(j = 0; j < psig_len; j++)
+        BIO_printf(mem, "%02x:", psig_data[j]);
       result = push_certinfo(data, mem, "Signature", i);
     }
 
@@ -2238,8 +2246,8 @@ static bool subj_alt_hostcheck(struct Curl_easy *data,
   (void)data;
 #endif
   if(Curl_cert_hostcheck(match_pattern, matchlen, hostname, hostlen)) {
-    infof(data, " subjectAltName: host \"%s\" matched cert's \"%s\"",
-          dispname, match_pattern);
+    infof(data, " subjectAltName: host \"%s\" matched cert's \"%.*s\"",
+          dispname, (int)matchlen, match_pattern);
     return TRUE;
   }
   return FALSE;
@@ -2342,8 +2350,12 @@ static CURLcode ossl_verifyhost(struct Curl_easy *data,
       /* only check alternatives of the same type the target is */
       if(check->type == target) {
         /* get data and length */
-        const char *altptr = (char *)ASN1_STRING_get0_data(check->d.ia5);
-        size_t altlen = (size_t) ASN1_STRING_length(check->d.ia5);
+        const char *altptr;
+        size_t altlen;
+        if(!check->d.ia5)
+          break;
+        altptr = (const char *)ASN1_STRING_get0_data(check->d.ia5);
+        altlen = (size_t) ASN1_STRING_length(check->d.ia5);
 
         switch(target) {
         case GEN_DNS: /* name/pattern comparison */
@@ -2356,7 +2368,7 @@ static CURLcode ossl_verifyhost(struct Curl_easy *data,
              It has been however verified that in 0.9.6 and 0.9.7, IA5String
              is always null-terminated.
           */
-          if((altlen == strlen(altptr)) &&
+          if((memchr(altptr, 0, altlen) == NULL) &&
              /* if this is not true, there was an embedded zero in the name
                 string and we cannot match it. */
              subj_alt_hostcheck(data, altptr, altlen,
@@ -2437,7 +2449,7 @@ static CURLcode ossl_verifyhost(struct Curl_easy *data,
 
         if((cnlen <= 0) || !cn)
           result = CURLE_OUT_OF_MEMORY;
-        else if((size_t)cnlen != strlen((char *)cn)) {
+        else if(memchr(cn, 0, cnlen) != NULL) {
           /* there was a terminating zero before the end of string, this
              cannot match and we return failure! */
           failf(data, "SSL: illegal cert name field");
@@ -2456,12 +2468,12 @@ static CURLcode ossl_verifyhost(struct Curl_easy *data,
     }
     else if(!Curl_cert_hostcheck((const char *)cn, cnlen,
                                  peer->hostname, hostlen)) {
-      failf(data, "SSL: certificate subject name '%s' does not match "
-            "target hostname '%s'", cn, peer->dispname);
+      failf(data, "SSL: certificate subject name '%.*s' does not match "
+            "target hostname '%s'", (int)cnlen, cn, peer->dispname);
       result = CURLE_PEER_FAILED_VERIFICATION;
     }
     else {
-      infof(data, " common name: %s (matched)", cn);
+      infof(data, " common name: %.*s (matched)", (int)cnlen, cn);
     }
     if(free_cn)
       OPENSSL_free(cn);
