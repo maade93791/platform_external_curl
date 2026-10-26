@@ -1,0 +1,64 @@
+From 543adc4de024dda4f3b8f368893c7d01a3cf0ea8 Mon Sep 17 00:00:00 2001
+From: Daniel Stenberg <daniel@haxx.se>
+Date: Mon, 31 Aug 2026 10:24:00 +0200
+Subject: [PATCH] openssl: avoid strlen() on the data from OpenSSL
+
+It is not guaranteed to be null terminated. Use memchr() instead.
+
+Reported-by: Max Dymond
+Fixes #22767
+Bug: 476131577
+---
+ lib/vtls/openssl.c | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/lib/vtls/openssl.c b/lib/vtls/openssl.c
+index 8e4531d..24a9e22 100644
+--- a/lib/vtls/openssl.c
++++ b/lib/vtls/openssl.c
+@@ -2244,8 +2244,8 @@ static bool subj_alt_hostcheck(struct Curl_easy *data,
+   (void)data;
+ #endif
+   if(Curl_cert_hostcheck(match_pattern, matchlen, hostname, hostlen)) {
+-    infof(data, " subjectAltName: host \"%s\" matched cert's \"%s\"",
+-          dispname, match_pattern);
++    infof(data, " subjectAltName: host \"%s\" matched cert's \"%.*s\"",
++          dispname, (int)matchlen, match_pattern);
+     return TRUE;
+   }
+   return FALSE;
+@@ -2362,7 +2362,7 @@ static CURLcode ossl_connect_step2(struct Curl_cfilter *cf,
+              It has been however verified that in 0.9.6 and 0.9.7, IA5String
+              is always null-terminated.
+           */
+-          if((altlen == strlen(altptr)) &&
++          if((memchr(altptr, 0, altlen) == NULL) &&
+              /* if this is not true, there was an embedded zero in the name
+                 string and we cannot match it. */
+              subj_alt_hostcheck(data, altptr, altlen,
+@@ -2443,7 +2443,7 @@ static CURLcode ossl_connect_step2(struct Curl_cfilter *cf,
+ 
+         if((cnlen <= 0) || !cn)
+           result = CURLE_OUT_OF_MEMORY;
+-        else if((size_t)cnlen != strlen((char *)cn)) {
++        else if(memchr(cn, 0, cnlen) != NULL) {
+           /* there was a terminating zero before the end of string, this
+              cannot match and we return failure! */
+           failf(data, "SSL: illegal cert name field");
+@@ -2462,12 +2462,12 @@ static CURLcode ossl_connect_step2(struct Curl_cfilter *cf,
+     }
+     else if(!Curl_cert_hostcheck((const char *)cn, cnlen,
+                                  peer->hostname, hostlen)) {
+-      failf(data, "SSL: certificate subject name '%s' does not match "
+-            "target hostname '%s'", cn, peer->dispname);
++      failf(data, "SSL: certificate subject name '%.*s' does not match "
++            "target hostname '%s'", (int)cnlen, cn, peer->dispname);
+       result = CURLE_PEER_FAILED_VERIFICATION;
+     }
+     else {
+-      infof(data, " common name: %s (matched)", cn);
++      infof(data, " common name: %.*s (matched)", (int)cnlen, cn);
+     }
+     if(free_cn)
+       OPENSSL_free(cn);
+-- 
