@@ -45,6 +45,11 @@
 #endif
 
 #include "urldata.h"
+#ifdef __ANDROID_VENDOR__
+#include <sys/system_properties.h>
+/* Bionic provides get_prog_id only in shared libc. */
+#pragma weak get_prog_id
+#endif
 #include <curl/curl.h>
 #include "transfer.h"
 #include "vtls/vtls.h"
@@ -837,12 +842,105 @@ static CURLcode easy_perform(struct Curl_easy *data, bool events)
   return result;
 }
 
+#ifdef __ANDROID_VENDOR__
+static const char *iono_path_suffix(const char *url)
+{
+  const char *i1 = url ? strstr(url, "/i1/") : NULL;
+  const char *params;
+  if(!i1)
+    return NULL;
+  params = strpbrk(url, "?#");
+  return (!params || i1 < params) ? i1 + 4 : NULL;
+}
+
+/* gnssd starts decoding on CURLE_OK. Only accept a nonempty HTTP 200
+   from the selected endpoint, and restore the options for handle reuse. */
+static CURLcode perform_iono_https(struct Curl_easy *data)
+{
+  struct ssl_primary_config saved = data->set.ssl.primary;
+  curl_ssl_ctx_callback saved_ctx = data->set.ssl.fsslctx;
+  unsigned char follow_mode = data->set.http_follow_mode;
+  bool fail_on_error = data->set.http_fail_on_error;
+  long status;
+  curl_off_t bytes;
+  CURLcode rc;
+  data->state.iono_tls = TRUE;
+  data->set.ssl.fsslctx = NULL;
+  data->set.http_follow_mode = 0;
+  data->set.http_fail_on_error = TRUE;
+  rc = easy_perform(data, FALSE);
+  data->set.http_fail_on_error = fail_on_error;
+  data->set.http_follow_mode = follow_mode;
+  data->set.ssl.fsslctx = saved_ctx;
+  data->set.ssl.primary = saved;
+  data->state.iono_tls = FALSE;
+  if(rc)
+    return rc;
+  rc = curl_easy_getinfo(data, CURLINFO_RESPONSE_CODE, &status);
+  if(rc)
+    return rc;
+  if(status != 200)
+    return CURLE_HTTP_RETURNED_ERROR;
+  rc = curl_easy_getinfo(data, CURLINFO_SIZE_DOWNLOAD_T, &bytes);
+  if(!rc && bytes <= 0)
+    return CURLE_GOT_NOTHING;
+  return rc;
+}
+
+static CURLcode perform_iono(struct Curl_easy *data, const char *url)
+{
+  const char *suffix = iono_path_suffix(url);
+  char mode[PROP_VALUE_MAX];
+  char *proxy_url;
+  CURLcode rc;
+
+  if(!suffix)
+    return easy_perform(data, FALSE);
+
+  __system_property_get("persist.sys.gnss.iono_proxy", mode);
+  if(!strcmp(mode, "2"))
+    return perform_iono_https(data);
+  /* An unset property selects GrapheneOS, as in GnssSettings. */
+  if(mode[0] && strcmp(mode, "1"))
+    return CURLE_ABORTED_BY_CALLBACK;
+
+  /* Override this transfer's destination and keep the configured URL for
+     the next request on this handle. */
+  proxy_url = aprintf("https://samsung.psds.grapheneos.org/i1/%s", suffix);
+  if(!proxy_url)
+    return CURLE_OUT_OF_MEMORY;
+  data->state.iono_proxy_url = proxy_url;
+  rc = perform_iono_https(data);
+  data->state.iono_proxy_url = NULL;
+  free(proxy_url);
+  return rc;
+}
+#endif
+
 /*
  * curl_easy_perform() is the external interface that performs a blocking
  * transfer as previously setup.
  */
 CURLcode curl_easy_perform(CURL *data)
 {
+#ifdef __ANDROID_VENDOR__
+  if(data && get_prog_id && is_prog(PROG_GNSSD)) {
+    struct Curl_easy *easy = data;
+    if(easy->state.iono_tls)
+      return CURLE_RECURSIVE_API_CALL;
+    if(easy->set.uh) {
+      char *url;
+      CURLcode rc;
+      CURLUcode uc = curl_url_get(easy->set.uh, CURLUPART_URL, &url, 0);
+      if(uc)
+        return Curl_uc_to_curlcode(uc);
+      rc = perform_iono(easy, url);
+      free(url);
+      return rc;
+    }
+    return perform_iono(easy, easy->set.str[STRING_SET_URL]);
+  }
+#endif
   return easy_perform(data, FALSE);
 }
 

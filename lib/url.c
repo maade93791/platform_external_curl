@@ -1799,6 +1799,56 @@ static void zonefrom_url(CURLU *uh, struct Curl_easy *data,
 #define zonefrom_url(a,b,c) Curl_nop_stmt
 #endif
 
+#ifdef __ANDROID_VENDOR__
+static CURLUcode iono_require_https(struct Curl_easy *data, CURLU *uh,
+                                    bool use_set_uh)
+{
+  const char *proxy_url = data->state.this_is_a_follow ? NULL :
+    data->state.iono_proxy_url;
+  char *scheme;
+  char *url;
+  CURLUcode uc;
+  if(proxy_url || !use_set_uh) {
+    uc = curl_url_set(uh, CURLUPART_URL,
+                      proxy_url ? proxy_url : data->state.url,
+                      CURLU_DEFAULT_SCHEME |
+                      (data->set.disallow_username_in_url ?
+                       CURLU_DISALLOW_USER : 0) |
+                      (data->set.path_as_is ? CURLU_PATH_AS_IS : 0));
+    if(uc)
+      return uc;
+  }
+  uc = curl_url_get(uh, CURLUPART_SCHEME, &scheme, 0);
+  if(uc)
+    return uc;
+  if(!data->state.this_is_a_follow && curl_strequal(scheme, "http")) {
+    char *port;
+    uc = curl_url_get(uh, CURLUPART_PORT, &port, CURLU_DEFAULT_PORT);
+    if(!uc) {
+      if(!strcmp(port, "80"))
+        uc = curl_url_set(uh, CURLUPART_PORT, NULL, 0);
+      free(port);
+    }
+    if(!uc)
+      uc = curl_url_set(uh, CURLUPART_SCHEME, "https", 0);
+  }
+  else if(!curl_strequal(scheme, "https"))
+    uc = CURLUE_UNSUPPORTED_SCHEME;
+  free(scheme);
+  if(uc)
+    return uc;
+
+  uc = curl_url_get(uh, CURLUPART_URL, &url, 0);
+  if(uc)
+    return uc;
+  if(data->state.url_alloc)
+    free(data->state.url);
+  data->state.url = url;
+  data->state.url_alloc = TRUE;
+  return CURLUE_OK;
+}
+#endif
+
 /*
  * Parse URL and fill in the relevant members of the connection struct.
  */
@@ -1823,6 +1873,15 @@ static CURLcode parseurlandfillconn(struct Curl_easy *data,
 
   if(!uh)
     return CURLE_OUT_OF_MEMORY;
+
+#ifdef __ANDROID_VENDOR__
+  if(data->state.iono_tls) {
+    uc = iono_require_https(data, uh, use_set_uh);
+    if(uc)
+      return Curl_uc_to_curlcode(uc);
+    use_set_uh = TRUE; /* uh and state.url already contain the HTTPS URL */
+  }
+#endif
 
   if(data->set.str[STRING_DEFAULT_PROTOCOL] &&
      !Curl_is_absolute_url(data->state.url, NULL, 0, TRUE)) {
@@ -3644,6 +3703,18 @@ static CURLcode create_conn(struct Curl_easy *data,
   result = Curl_ssl_easy_config_complete(data);
   if(result)
     goto out;
+
+#ifdef __ANDROID_VENDOR__
+  if(data->state.iono_tls) {
+    /* Apply the trust policy before looking up connections or TLS sessions. */
+    struct ssl_primary_config *tls = &data->set.ssl.primary;
+    tls->verifypeer = TRUE;
+    tls->verifyhost = TRUE;
+    tls->CAfile = NULL;
+    tls->ca_info_blob = NULL;
+    tls->CApath = "/apex/com.android.conscrypt/cacerts";
+  }
+#endif
 
   Curl_cpool_prune_dead(data);
 

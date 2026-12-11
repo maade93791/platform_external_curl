@@ -1076,6 +1076,9 @@ struct UrlState {
   CURLU *uh; /* URL handle for the current parsed URL */
   struct urlpieces up;
   char *url;        /* work URL, copied from UserDefined */
+#ifdef __ANDROID_VENDOR__
+  const char *iono_proxy_url; /* borrowed for the duration of easy_perform */
+#endif
   char *referer;    /* referer string */
   struct curl_slist *resolve; /* set to point to the set.resolve list when
                                  this should be dealt with in pretransfer */
@@ -1170,6 +1173,9 @@ struct UrlState {
   BIT(list_only);      /* list directory contents */
 #endif
   BIT(url_alloc);   /* URL string is malloc()'ed */
+#ifdef __ANDROID_VENDOR__
+  BIT(iono_tls); /* require authenticated HTTPS for this GNSS correction */
+#endif
   BIT(referer_alloc); /* referer string is malloc()ed */
   BIT(wildcard_resolve); /* Set to true if any resolve change is a wildcard */
   BIT(upload);         /* upload request */
